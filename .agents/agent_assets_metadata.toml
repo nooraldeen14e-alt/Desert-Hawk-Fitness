@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "QsF6KH2u150-WhvSqgKpM"
+uri = "file://artifacts/desert-hawk-gym/src/assets/images/hero.png"
+type = "image"
+title = "Intense gym hero background"
+
+[[generated]]
+id = "usUdBTXD7cQQl8dknOcaC"
+uri = "file://artifacts/desert-hawk-gym/src/assets/images/trainer-1.png"
+type = "image"
+title = "Fierce male trainer portrait"
+
+[[generated]]
+id = "7al4b-6pkaP-Koh6hCPFF"
+uri = "file://artifacts/desert-hawk-gym/src/assets/images/trainer-2.png"
+type = "image"
+title = "Fierce female trainer portrait"
+
+[[generated]]
+id = "wXENiYi619UDE9ktRgxhU"
+uri = "file://artifacts/desert-hawk-gym/src/assets/images/trainer-3.png"
+type = "image"
+title = "Intense male trainer portrait"
+
+[[generated]]
+id = "G1eNGS902B1ZSHoh0-y-N"
+uri = "file://artifacts/desert-hawk-gym/src/assets/images/facility-1.png"
+type = "image"
+title = "Gritty gym floor with weights"
+
+[[generated]]
+id = "ejULDYicOD9M09xt6M_e8"
+uri = "file://artifacts/desert-hawk-gym/src/assets/images/facility-2.png"
+type = "image"
+title = "Gym power racks in dark"
