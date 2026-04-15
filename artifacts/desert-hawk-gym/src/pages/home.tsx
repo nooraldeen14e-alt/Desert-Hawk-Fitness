@@ -349,7 +349,7 @@ export default function Home() {
           <div>
             <h4 className="text-white font-display uppercase tracking-widest mb-6">Contact</h4>
             <ul className="space-y-4 font-sans text-gray-400">
-              <li className="flex items-center"><MapPin className="w-4 h-4 mr-3 text-primary" /> 1200 Iron Way, Phoenix, AZ</li>
+              <li className="flex items-center"><MapPin className="w-4 h-4 mr-3 text-primary" /> Al Tawon, Tiger 2 Tower</li>
               <li className="flex items-center"><Phone className="w-4 h-4 mr-3 text-primary" /> +971 542214525</li>
               <li className="flex items-center"><Mail className="w-4 h-4 mr-3 text-primary" /> sweat@deserthawk.fit</li>
             </ul>
