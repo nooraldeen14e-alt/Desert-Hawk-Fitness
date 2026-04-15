@@ -4,7 +4,7 @@ import { ChevronRight, ArrowRight, MapPin, Phone, Mail, Instagram, Facebook, Twi
 import { Button } from "@/components/ui/button";
 
 import heroBg from "@/assets/images/hero.png";
-import trainer1 from "@/assets/images/trainer-1.png";
+import trainer1 from "@/assets/images/trainer-wassim.jpg";
 import trainer2 from "@/assets/images/trainer-2.png";
 import trainer3 from "@/assets/images/trainer-3.png";
 import facility1 from "@/assets/images/facility-1.png";
@@ -198,7 +198,7 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
-              { name: "Jaxson 'Brute' Vane", role: "Powerlifting Coach", img: trainer1 },
+              { name: "Wassim Hassan", role: "Powerlifting Coach", img: trainer1 },
               { name: "Elena Reyes", role: "HIIT & Conditioning", img: trainer2 },
               { name: "Marcus Thorne", role: "Combat Specialist", img: trainer3 }
             ].map((trainer, i) => (
