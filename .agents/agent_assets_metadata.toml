@@ -36,3 +36,21 @@ id = "ejULDYicOD9M09xt6M_e8"
 uri = "file://artifacts/desert-hawk-gym/src/assets/images/facility-2.png"
 type = "image"
 title = "Gym power racks in dark"
+
+[[generated]]
+id = "glt8BXWlFhCOSCkG6kJSE"
+uri = "file://artifacts/desert-hawk-gym/src/assets/images/about-hero.png"
+type = "image"
+title = "Desert gym origin story"
+
+[[generated]]
+id = "C7VgbyoPyyhy80qZRqySB"
+uri = "file://artifacts/desert-hawk-gym/src/assets/images/about-origin.png"
+type = "image"
+title = "Close up chalked hands"
+
+[[generated]]
+id = "pip7fSyrR5UHsurNtsyug"
+uri = "file://artifacts/desert-hawk-gym/src/assets/images/trainer-4.png"
+type = "image"
+title = "Female powerlifting coach"

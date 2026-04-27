@@ -1,0 +1,143 @@
+import React from "react";
+import { motion } from "framer-motion";
+import { SiteNav } from "@/components/site-nav";
+import { SiteFooter } from "@/components/site-footer";
+import trainer1 from "@/assets/images/trainer-wassim.jpg";
+import trainer2 from "@/assets/images/trainer-2.png";
+import trainer3 from "@/assets/images/trainer-3.png";
+import trainer4 from "@/assets/images/trainer-4.png";
+
+const fadeInUp = {
+  hidden: { opacity: 0, y: 40 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } }
+};
+
+const trainers = [
+  {
+    name: "Wassim Hassan",
+    role: "Head Coach / Powerlifting",
+    img: trainer1,
+    bio: "A competitive powerlifter with over a decade of experience moving heavy iron. Wassim doesn't care about your excuses, only your next PR.",
+    specialties: ["Powerlifting", "Strength Programming", "Form Correction"],
+    certs: "IPF Certified Coach, ISSA Elite"
+  },
+  {
+    name: "Elena Reyes",
+    role: "HIIT & Conditioning",
+    img: trainer2,
+    bio: "Elena's workouts are designed to break you down and build an unbreakable engine. Her circuits are legendary for their intensity.",
+    specialties: ["HIIT", "Endurance", "Functional Movement"],
+    certs: "CrossFit L2, NASM CPT"
+  },
+  {
+    name: "Marcus Thorne",
+    role: "Combat Specialist",
+    img: trainer3,
+    bio: "Former amateur MMA fighter who brings the aggression of the cage to the gym floor. Marcus teaches striking with precision and power.",
+    specialties: ["Boxing", "Muay Thai", "Combat Conditioning"],
+    certs: "USA Boxing Coach, ACE CPT"
+  },
+  {
+    name: "Sarah Vane",
+    role: "Strength & Hypertrophy",
+    img: trainer4,
+    bio: "Sarah focuses on structural balance, muscle growth, and bulletproofing the body against injury. She turns weak points into weapons.",
+    specialties: ["Bodybuilding", "Rehabilitation", "Biomechanics"],
+    certs: "CSCS, NSCA Certified"
+  }
+];
+
+export default function Trainers() {
+  return (
+    <div className="min-h-screen bg-background text-foreground overflow-hidden selection:bg-primary selection:text-white">
+      <SiteNav />
+
+      {/* HEADER SECTION */}
+      <section className="relative h-[60vh] flex items-center justify-center overflow-hidden pt-20 bg-secondary">
+        <div className="absolute inset-0 z-0 bg-[radial-gradient(ellipse_at_center,rgba(255,107,0,0.15),transparent_50%)]" />
+        
+        <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
+          <motion.h1 
+            initial={{ opacity: 0, scale: 0.9 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
+            className="text-6xl md:text-[8rem] leading-none font-display uppercase tracking-tighter text-white mb-6"
+          >
+            The <span className="text-primary italic">Alphas</span>
+          </motion.h1>
+          <motion.p 
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            className="text-gray-400 font-sans text-xl md:text-2xl max-w-2xl mx-auto leading-relaxed"
+          >
+            Meet the predators of Desert Hawk. Elite specialists forged in the fire of discipline.
+          </motion.p>
+        </div>
+      </section>
+
+      {/* ROSTER SECTION */}
+      <section className="py-24 px-6 md:px-12 bg-background">
+        <div className="max-w-7xl mx-auto flex flex-col gap-32">
+          {trainers.map((trainer, i) => (
+            <motion.div 
+              key={i}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, margin: "-100px" }}
+              variants={fadeInUp}
+              className={`flex flex-col ${i % 2 !== 0 ? 'md:flex-row-reverse' : 'md:flex-row'} items-center gap-12 md:gap-24`}
+            >
+              {/* Image */}
+              <div className="w-full md:w-1/2 relative group">
+                <div className="relative h-[600px] overflow-hidden border border-border">
+                  <img 
+                    src={trainer.img} 
+                    alt={trainer.name} 
+                    className="w-full h-full object-cover filter grayscale contrast-125 group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60" />
+                </div>
+                {/* Decorative Elements */}
+                <div className="absolute -bottom-6 -right-6 text-8xl font-display text-primary opacity-20 pointer-events-none">
+                  0{i + 1}
+                </div>
+              </div>
+
+              {/* Info */}
+              <div className="w-full md:w-1/2 flex flex-col">
+                <h4 className="text-primary font-sans font-bold uppercase tracking-[0.2em] mb-4">
+                  {trainer.role}
+                </h4>
+                <h2 className="text-5xl md:text-7xl font-display uppercase text-white mb-8">
+                  {trainer.name}
+                </h2>
+                <p className="text-gray-400 font-sans text-lg mb-8 leading-relaxed">
+                  {trainer.bio}
+                </p>
+                
+                <div className="mb-8">
+                  <h5 className="text-white font-sans font-bold uppercase tracking-wider text-sm mb-4">Specialties</h5>
+                  <div className="flex flex-wrap gap-3">
+                    {trainer.specialties.map((spec, j) => (
+                      <span key={j} className="px-4 py-2 bg-secondary border border-border text-gray-300 font-sans text-sm uppercase tracking-wider">
+                        {spec}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div>
+                  <h5 className="text-white font-sans font-bold uppercase tracking-wider text-sm mb-2">Credentials</h5>
+                  <p className="text-gray-500 font-sans">{trainer.certs}</p>
+                </div>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </section>
+
+      <SiteFooter />
+    </div>
+  );
+}

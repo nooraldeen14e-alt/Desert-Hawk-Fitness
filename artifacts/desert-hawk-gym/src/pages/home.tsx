@@ -1,7 +1,10 @@
 import React, { useEffect, useRef } from "react";
 import { motion, useScroll, useTransform, useInView } from "framer-motion";
-import { ChevronRight, ArrowRight, MapPin, Phone, Mail, Instagram, Facebook, Twitter } from "lucide-react";
+import { ChevronRight, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { SiteNav } from "@/components/site-nav";
+import { SiteFooter } from "@/components/site-footer";
+import { Link } from "wouter";
 
 import heroBg from "@/assets/images/hero.png";
 import trainer1 from "@/assets/images/trainer-wassim.jpg";
@@ -30,22 +33,7 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-background text-foreground overflow-hidden selection:bg-primary selection:text-white">
-      {/* NAVBAR */}
-      <nav className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4 md:px-12 mix-blend-difference text-white">
-        <div className="text-3xl font-display uppercase tracking-widest flex items-center gap-2">
-          <span className="text-primary">Desert</span>
-          <span>Hawk</span>
-        </div>
-        <div className="hidden md:flex items-center gap-8 font-sans text-sm font-semibold uppercase tracking-wider">
-          <a href="#philosophy" className="hover:text-primary transition-colors">Philosophy</a>
-          <a href="#programs" className="hover:text-primary transition-colors">Programs</a>
-          <a href="#trainers" className="hover:text-primary transition-colors">Trainers</a>
-          <a href="#pricing" className="hover:text-primary transition-colors">Membership</a>
-        </div>
-        <Button className="rounded-none bg-primary text-primary-foreground hover:bg-primary/90 font-display text-lg tracking-wider px-8 uppercase h-12">
-          Join Now
-        </Button>
-      </nav>
+      <SiteNav />
 
       {/* HERO SECTION */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
@@ -333,52 +321,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* FOOTER */}
-      <footer className="bg-black pt-20 pb-10 px-6 md:px-12 border-t border-border">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
-          <div className="md:col-span-2">
-            <div className="text-4xl font-display uppercase tracking-widest flex items-center gap-2 mb-6 text-white">
-              <span className="text-primary">Desert</span>
-              <span>Hawk</span>
-            </div>
-            <p className="text-gray-500 font-sans max-w-md">
-              A high-intensity training facility born from the desert. We forge strength, resilience, and iron will.
-            </p>
-          </div>
-          
-          <div>
-            <h4 className="text-white font-display uppercase tracking-widest mb-6">Contact</h4>
-            <ul className="space-y-4 font-sans text-gray-400">
-              <li className="flex items-center"><MapPin className="w-4 h-4 mr-3 text-primary" /> Al Tawon, Tiger 2 Tower</li>
-              <li className="flex items-center"><Phone className="w-4 h-4 mr-3 text-primary" /> +971 542214525</li>
-              <li className="flex items-center"><Mail className="w-4 h-4 mr-3 text-primary" /> sweat@deserthawk.fit</li>
-            </ul>
-          </div>
-          
-          <div>
-            <h4 className="text-white font-display uppercase tracking-widest mb-6">Socials</h4>
-            <div className="flex gap-4">
-              <a href="https://www.instagram.com/deserthawkgym?igsh=MXBwOWRjb29oMDAwcA==" target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-border flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-colors">
-                <Instagram className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-10 h-10 border border-border flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-colors">
-                <Facebook className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-10 h-10 border border-border flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-colors">
-                <Twitter className="w-5 h-5" />
-              </a>
-            </div>
-          </div>
-        </div>
-        
-        <div className="max-w-7xl mx-auto pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center text-gray-600 text-sm font-sans">
-          <p>&copy; {new Date().getFullYear()} Desert Hawk Gym. All rights reserved.</p>
-          <div className="flex gap-4 mt-4 md:mt-0">
-            <a href="#" className="hover:text-primary transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-primary transition-colors">Terms of Service</a>
-          </div>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }
