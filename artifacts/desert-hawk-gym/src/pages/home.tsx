@@ -70,8 +70,7 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-lg md:text-2xl font-sans text-gray-300 max-w-2xl font-light mb-10"
           >
-            Not just a gym. A crucible. The desert shows no mercy, and neither do we. 
-            Build relentless power at Desert Hawk.
+            More than a gym — this is where discipline is built and limits are broken. Train with purpose at Desert Hawk.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
