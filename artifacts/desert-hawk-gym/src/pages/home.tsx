@@ -4,7 +4,6 @@ import { ChevronRight, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
-import { ScrollBarbell } from "@/components/scroll-barbell";
 import { Link } from "wouter";
 
 import heroBg from "@/assets/images/hero.png";
@@ -93,9 +92,6 @@ export default function Home() {
           <div className="w-[1px] h-16 bg-gradient-to-b from-primary to-transparent" />
         </motion.div>
       </section>
-
-      {/* SCROLL BARBELL */}
-      <ScrollBarbell />
 
       {/* PHILOSOPHY SECTION */}
       <section id="philosophy" className="py-32 px-6 md:px-12 bg-background relative">
