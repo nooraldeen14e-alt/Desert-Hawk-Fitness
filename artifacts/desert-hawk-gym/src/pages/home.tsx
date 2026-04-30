@@ -51,7 +51,7 @@ export default function Home() {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, ease: "easeOut" }}
-            className="text-7xl md:text-[9rem] leading-none font-display uppercase tracking-tighter text-white mb-6 drop-shadow-2xl"
+            className="text-5xl md:text-7xl leading-none font-display uppercase tracking-tighter text-white mb-6 drop-shadow-2xl"
           >
             Start The Journey <br/>
             <span className="text-primary">Today</span>
