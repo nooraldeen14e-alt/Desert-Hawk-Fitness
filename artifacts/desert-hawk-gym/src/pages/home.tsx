@@ -53,8 +53,8 @@ export default function Home() {
             transition={{ duration: 1, ease: "easeOut" }}
             className="text-5xl md:text-7xl leading-none font-display uppercase tracking-tighter text-white mb-6 drop-shadow-2xl"
           >
-            Start The Journey <br/>
-            <span className="text-primary">Today</span>
+            Start Your <br/>
+            Journey <span className="text-primary">Today</span>
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
