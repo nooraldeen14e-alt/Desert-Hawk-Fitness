@@ -61,14 +61,14 @@ export default function Contact() {
                   <MapPin className="w-6 h-6 text-primary mt-1 shrink-0" />
                   <div>
                     <h4 className="text-white font-sans font-bold uppercase tracking-wider text-sm mb-2">Location</h4>
-                    <p className="text-gray-400 font-sans">Al Tawon<br/>Tiger 2 Tower<br/>Sharjah, UAE</p>
+                    <p className="text-gray-400 font-sans">Tiger Building<br/>Al Taawun St, Sharjah<br/>UAE</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
                   <Phone className="w-6 h-6 text-primary mt-1 shrink-0" />
                   <div>
                     <h4 className="text-white font-sans font-bold uppercase tracking-wider text-sm mb-2">Phone</h4>
-                    <p className="text-gray-400 font-sans">+971 542214525</p>
+                    <p className="text-gray-400 font-sans">+971 54 221 4525</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -82,7 +82,7 @@ export default function Contact() {
                   <Clock className="w-6 h-6 text-primary mt-1 shrink-0" />
                   <div>
                     <h4 className="text-white font-sans font-bold uppercase tracking-wider text-sm mb-2">Hours</h4>
-                    <p className="text-gray-400 font-sans">Mon - Sun<br/>05:00 AM - 11:00 PM</p>
+                    <p className="text-gray-400 font-sans">Daily<br/>05:00 AM – 1:30 AM</p>
                   </div>
                 </div>
               </div>
@@ -120,7 +120,7 @@ export default function Contact() {
           >
             <div className="absolute inset-0 pointer-events-none border-2 border-primary translate-x-4 translate-y-4 -z-10 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform duration-500" />
             <iframe 
-              src="https://www.google.com/maps?q=Al+Tawon+Tiger+2+Tower&output=embed" 
+              src="https://www.google.com/maps?q=Tiger+Building+Al+Taawun+St+Sharjah&output=embed" 
               className="w-full h-full grayscale contrast-125 opacity-80 hover:opacity-100 hover:grayscale-0 transition-all duration-700"
               style={{ border: 0 }}
               allowFullScreen={false}

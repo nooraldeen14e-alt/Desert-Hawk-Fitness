@@ -95,7 +95,7 @@ export default function About() {
               It started with a simple idea: training should be hard. It shouldn't be comfortable. The modern fitness industry has softened the edges of what it means to truly push the human body.
             </motion.p>
             <motion.p variants={fadeInUp} className="text-gray-400 font-sans text-lg mb-6 leading-relaxed">
-              Desert Hawk was founded by athletes who wanted a space where the only metric that mattered was effort. We took an industrial space in Tiger 2 Tower, filled it with the heaviest, most resilient equipment we could find, and opened the doors to those willing to do the work.
+              Desert Hawk was founded by athletes who wanted a space where the only metric that mattered was effort. We took a raw space in the Tiger Building on Al Taawun St, filled it with the heaviest, most resilient equipment we could find, and opened the doors to those willing to do the work.
             </motion.p>
           </motion.div>
         </div>
