@@ -53,8 +53,8 @@ export default function Home() {
             transition={{ duration: 1, ease: "easeOut" }}
             className="text-7xl md:text-[9rem] leading-none font-display uppercase tracking-tighter text-white mb-6 drop-shadow-2xl"
           >
-            Forge <br/>
-            <span className="text-primary italic">Iron</span> Will
+            Start The Journey <br/>
+            <span className="text-primary">Today</span>
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
