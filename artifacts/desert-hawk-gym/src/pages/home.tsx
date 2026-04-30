@@ -70,12 +70,14 @@ export default function Home() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.6 }}
           >
-            <a href="#pricing">
-              <Button size="lg" className="rounded-none bg-primary hover:bg-white hover:text-black text-white font-display text-2xl tracking-widest px-12 py-8 uppercase transition-all duration-300 group">
-                Start The Grind
-                <ArrowRight className="ml-2 w-6 h-6 group-hover:translate-x-2 transition-transform" />
-              </Button>
-            </a>
+            <Button
+              size="lg"
+              onClick={() => document.getElementById("pricing")?.scrollIntoView({ behavior: "smooth" })}
+              className="rounded-none bg-primary hover:bg-white hover:text-black text-white font-display text-2xl tracking-widest px-12 py-8 uppercase transition-all duration-300 group"
+            >
+              Start The Grind
+              <ArrowRight className="ml-2 w-6 h-6 group-hover:translate-x-2 transition-transform" />
+            </Button>
           </motion.div>
         </div>
         
