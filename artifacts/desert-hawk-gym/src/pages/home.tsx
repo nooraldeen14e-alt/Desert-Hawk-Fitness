@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from "react";
 import { motion, useScroll, useTransform, useInView } from "framer-motion";
-import { ChevronRight, ArrowRight } from "lucide-react";
+import { ChevronRight, ArrowRight, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
@@ -328,6 +328,56 @@ export default function Home() {
             <Button size="lg" className="rounded-none bg-primary text-black hover:bg-white hover:text-black font-display text-2xl tracking-widest px-12 py-8 uppercase transition-all duration-300">
               Claim Your Free Pass
             </Button>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* FIND US MAP SECTION */}
+      <section className="py-24 px-6 md:px-12 bg-background">
+        <div className="max-w-6xl mx-auto">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.7 }}
+            className="text-center mb-12"
+          >
+            <p className="text-primary font-sans font-bold uppercase tracking-[0.3em] text-sm mb-3">Location</p>
+            <h2 className="text-4xl md:text-6xl font-display uppercase text-white">Find <span className="text-primary">Us</span></h2>
+            <p className="text-gray-400 font-sans mt-4">Tiger Building, Al Taawun St, Sharjah — Open Daily 5:00 AM – 1:30 AM</p>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            className="rounded-2xl overflow-hidden border border-border shadow-2xl shadow-primary/10"
+          >
+            <iframe
+              src="https://maps.google.com/maps?q=Tiger+Building+Al+Taawun+St+Sharjah+UAE&output=embed&z=16"
+              width="100%"
+              height="450"
+              style={{ border: 0, display: "block" }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Desert Hawk Gym Location"
+            />
+            <div className="bg-secondary px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div className="flex items-center gap-3">
+                <MapPin className="w-5 h-5 text-primary shrink-0" />
+                <span className="text-white font-sans text-sm">Tiger Building, Al Taawun St, Sharjah, UAE</span>
+              </div>
+              <a
+                href="https://maps.app.goo.gl/gEFLpbJidXHWwvNy5"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-primary text-white text-sm font-sans font-bold uppercase tracking-widest px-5 py-2.5 rounded-lg hover:bg-primary/90 transition-colors shrink-0"
+              >
+                Get Directions
+              </a>
+            </div>
           </motion.div>
         </div>
       </section>
