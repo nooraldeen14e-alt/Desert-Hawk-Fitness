@@ -51,10 +51,18 @@ export default function Home() {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 1, ease: "easeOut" }}
-            className="text-5xl md:text-7xl leading-none font-display uppercase tracking-tighter text-white mb-6 drop-shadow-2xl"
+            className="leading-none font-display uppercase text-white mb-6"
           >
-            Start Your <br/>
-            Journey <span className="text-primary">Today</span>
+            <span
+              className="block text-6xl md:text-8xl tracking-widest"
+              style={{ WebkitTextStroke: "2px white", color: "transparent" }}
+            >
+              Start Your
+            </span>
+            <span className="block text-7xl md:text-[9rem] tracking-tight">
+              Journey{" "}
+              <span className="text-primary">Today</span>
+            </span>
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}
