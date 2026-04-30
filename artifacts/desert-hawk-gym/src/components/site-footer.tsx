@@ -11,9 +11,15 @@ export function SiteFooter() {
             <span className="text-primary">Desert</span>
             <span>Hawk</span>
           </div>
-          <p className="text-gray-500 font-sans max-w-md">
-            A high-intensity training facility born from the desert. We forge strength, resilience, and iron will.
-          </p>
+          <a
+            href="https://maps.app.goo.gl/gEFLpbJidXHWwvNy5"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-gray-400 hover:text-primary transition-colors font-sans text-sm"
+          >
+            <MapPin className="w-4 h-4 text-primary shrink-0" />
+            Find us on Google Maps
+          </a>
         </div>
         
         <div>
