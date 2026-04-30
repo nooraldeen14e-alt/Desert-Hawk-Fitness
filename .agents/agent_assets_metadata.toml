@@ -54,3 +54,21 @@ id = "pip7fSyrR5UHsurNtsyug"
 uri = "file://artifacts/desert-hawk-gym/src/assets/images/trainer-4.png"
 type = "image"
 title = "Female powerlifting coach"
+
+[[generated]]
+id = "L4cr0AuGcitpfKEe6On9D"
+uri = "file://artifacts/mockup-sandbox/public/images/gold-hero.png"
+type = "image"
+title = "Luxury gym interior with gold"
+
+[[generated]]
+id = "THB95gHbyGvZ_sGp8EJop"
+uri = "file://artifacts/mockup-sandbox/public/images/earth-hero.png"
+type = "image"
+title = "Desert military training camp hero"
+
+[[generated]]
+id = "qzG9O_JD8Dqkt4OIAYT-G"
+uri = "file://artifacts/mockup-sandbox/public/images/neon-hero.png"
+type = "image"
+title = "Cyberpunk gym hero background"
