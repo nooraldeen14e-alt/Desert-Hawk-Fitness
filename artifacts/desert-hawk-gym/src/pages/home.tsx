@@ -292,7 +292,7 @@ export default function Home() {
             className="text-center mb-20"
           >
             <h2 className="text-5xl md:text-7xl font-display uppercase text-white">Pricing</h2>
-            <p className="text-gray-400 mt-4 max-w-xl mx-auto font-sans text-lg">Straightforward pricing. No hidden fees. Just sweat.</p>
+            <p className="text-gray-400 mt-4 max-w-xl mx-auto font-sans text-lg">Straightforward pricing. No hidden fees. Just results.</p>
           </motion.div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-7xl mx-auto">
