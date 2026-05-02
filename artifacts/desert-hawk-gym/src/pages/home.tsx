@@ -249,7 +249,7 @@ export default function Home() {
             variants={fadeInUp}
             className="text-center mb-20"
           >
-            <h2 className="text-5xl md:text-7xl font-display uppercase text-white"><span className="text-primary">Pricing</span></h2>
+            <h2 className="text-5xl md:text-7xl font-display uppercase text-white">Pricing</h2>
             <p className="text-gray-400 mt-4 max-w-xl mx-auto font-sans text-lg">Straightforward pricing. No hidden fees. Just sweat.</p>
           </motion.div>
 
