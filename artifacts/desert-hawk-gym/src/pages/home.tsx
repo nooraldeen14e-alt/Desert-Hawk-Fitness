@@ -412,20 +412,10 @@ export default function Home() {
             initial={{ opacity: 0, scale: 0.9 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
-            className="text-5xl md:text-8xl font-display uppercase text-white mb-8"
+            className="text-5xl md:text-8xl font-display uppercase text-white"
           >
             Ready To <br/> <span className="text-primary">Burn?</span>
           </motion.h2>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ delay: 0.2 }}
-          >
-            <Button size="lg" className="rounded-none bg-primary text-black hover:bg-white hover:text-black font-display text-2xl tracking-widest px-12 py-8 uppercase transition-all duration-300">
-              Claim Your Free Pass
-            </Button>
-          </motion.div>
         </div>
       </section>
 
