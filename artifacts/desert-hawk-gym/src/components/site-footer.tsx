@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "wouter";
-import { MapPin, Phone, Mail, Instagram, Facebook, Twitter } from "lucide-react";
+import { MapPin, Phone, Mail, Instagram } from "lucide-react";
 
 export function SiteFooter() {
   return (
@@ -52,12 +52,6 @@ export function SiteFooter() {
             <div className="flex gap-4">
               <a href="https://www.instagram.com/deserthawkgym?igsh=MXBwOWRjb29oMDAwcA==" target="_blank" rel="noopener noreferrer" className="w-10 h-10 border border-border flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-colors">
                 <Instagram className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-10 h-10 border border-border flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-colors">
-                <Facebook className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-10 h-10 border border-border flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-colors">
-                <Twitter className="w-5 h-5" />
               </a>
             </div>
           </div>
