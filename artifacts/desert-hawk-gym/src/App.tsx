@@ -9,6 +9,7 @@ import Classes from "@/pages/classes";
 import Trainers from "@/pages/trainers";
 import About from "@/pages/about";
 import Contact from "@/pages/contact";
+import CheckoutSuccess from "@/pages/checkout-success";
 
 const queryClient = new QueryClient();
 
@@ -20,6 +21,7 @@ function Router() {
       <Route path="/trainers" component={Trainers} />
       <Route path="/about" component={About} />
       <Route path="/contact" component={Contact} />
+      <Route path="/checkout/success" component={CheckoutSuccess} />
       <Route component={NotFound} />
     </Switch>
   );

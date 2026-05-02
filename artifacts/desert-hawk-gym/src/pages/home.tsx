@@ -1,10 +1,18 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { motion, useScroll, useTransform, useInView } from "framer-motion";
 import { ChevronRight, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
 import { Link } from "wouter";
+import CheckoutModal from "@/components/checkout-modal";
+
+const PLANS = [
+  { key: '1month',  name: '1 Month',   price: '210',  priceId: 'price_1TSgUXIOeMk3NQMlTSR3p5jN' },
+  { key: '3months', name: '3 Months',  price: '525',  priceId: 'price_1TSgUYIOeMk3NQMlDGAJkYvk' },
+  { key: '6months', name: '6 Months',  price: '945',  priceId: 'price_1TSgUYIOeMk3NQMlFWXgresh' },
+  { key: '1year',   name: '1 Year',    price: '1575', priceId: 'price_1TSgUZIOeMk3NQMlW8dWC8uy' },
+];
 
 import heroBg from "@/assets/images/hero.png";
 import trainer1 from "@/assets/images/trainer-wassim.jpg";
@@ -30,10 +38,19 @@ const staggerContainer = {
 export default function Home() {
   const { scrollYProgress } = useScroll();
   const heroY = useTransform(scrollYProgress, [0, 1], ["0%", "50%"]);
+  const [checkoutPlan, setCheckoutPlan] = useState<typeof PLANS[0] | null>(null);
 
   return (
     <div className="min-h-screen bg-background text-foreground overflow-hidden selection:bg-primary selection:text-white">
       <SiteNav />
+      {checkoutPlan && (
+        <CheckoutModal
+          planName={checkoutPlan.name}
+          planPrice={checkoutPlan.price}
+          priceId={checkoutPlan.priceId}
+          onClose={() => setCheckoutPlan(null)}
+        />
+      )}
 
       {/* HERO SECTION */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
@@ -273,7 +290,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Button variant="outline" className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black group-hover:bg-black/10 uppercase font-bold tracking-widest py-5 transition-colors duration-300">
+              <Button variant="outline" onClick={() => setCheckoutPlan(PLANS[0])} className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black group-hover:bg-black/10 uppercase font-bold tracking-widest py-5 transition-colors duration-300">
                 Select Plan
               </Button>
             </motion.div>
@@ -300,7 +317,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Button variant="outline" className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black group-hover:bg-black/10 uppercase font-bold tracking-widest py-5 transition-colors duration-300">
+              <Button variant="outline" onClick={() => setCheckoutPlan(PLANS[1])} className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black group-hover:bg-black/10 uppercase font-bold tracking-widest py-5 transition-colors duration-300">
                 Select Plan
               </Button>
             </motion.div>
@@ -324,7 +341,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Button variant="outline" className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black group-hover:bg-black/10 uppercase font-bold tracking-widest py-5 transition-colors duration-300">
+              <Button variant="outline" onClick={() => setCheckoutPlan(PLANS[2])} className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black group-hover:bg-black/10 uppercase font-bold tracking-widest py-5 transition-colors duration-300">
                 Select Plan
               </Button>
             </motion.div>
@@ -351,7 +368,7 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Button variant="outline" className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black group-hover:bg-black/10 uppercase font-bold tracking-widest py-5 transition-colors duration-300">
+              <Button variant="outline" onClick={() => setCheckoutPlan(PLANS[3])} className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black group-hover:bg-black/10 uppercase font-bold tracking-widest py-5 transition-colors duration-300">
                 Select Plan
               </Button>
             </motion.div>
