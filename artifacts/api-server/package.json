@@ -20,7 +20,8 @@
     "pino-http": "^10",
     "resend": "^6.12.2",
     "stripe": "*",
-    "stripe-replit-sync": "*"
+    "stripe-replit-sync": "*",
+    "zod": "catalog:"
   },
   "devDependencies": {
     "@types/cookie-parser": "^1.4.10",

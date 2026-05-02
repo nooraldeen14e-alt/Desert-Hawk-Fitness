@@ -10,8 +10,8 @@ const ContactSchema = z.object({
   message: z.string().trim().min(1, "Message is required").max(5000),
 });
 
-const TO_ADDRESS = "sweat@deserthawk.fit";
-const FROM_ADDRESS = "Desert Hawk Gym <onboarding@resend.dev>";
+const TO_ADDRESS = process.env.CONTACT_TO_EMAIL ?? "nooraldeen14e@gmail.com";
+const FROM_ADDRESS = process.env.CONTACT_FROM_EMAIL ?? "Desert Hawk Gym <onboarding@resend.dev>";
 
 router.post("/contact", async (req, res) => {
   const apiKey = process.env.RESEND_API_KEY;
