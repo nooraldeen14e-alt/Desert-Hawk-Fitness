@@ -253,19 +253,19 @@ export default function Home() {
             <p className="text-gray-400 mt-4 max-w-xl mx-auto font-sans text-lg">Straightforward pricing. No hidden fees. Just sweat.</p>
           </motion.div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6 max-w-7xl mx-auto">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-7xl mx-auto">
             {/* 1 Month */}
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0 }}
-              className="bg-background border border-border p-8 flex flex-col"
+              className="bg-background border border-border p-5 flex flex-col"
             >
-              <h3 className="text-2xl font-display uppercase text-white mb-2">1 Month</h3>
-              <p className="text-gray-400 mb-6 font-sans text-sm">Kick things off. No commitment required.</p>
-              <div className="text-5xl font-display text-primary mb-2">210<span className="text-lg text-gray-500"> AED</span></div>
-              <p className="text-gray-500 font-sans text-xs mb-8">one-time</p>
+              <h3 className="text-xl font-display uppercase text-white mb-2">1 Month</h3>
+              <p className="text-gray-400 mb-4 font-sans text-xs">Kick things off. No commitment required.</p>
+              <div className="text-4xl font-display text-primary mb-1">210<span className="text-sm text-gray-500"> AED</span></div>
+              <p className="text-gray-500 font-sans text-xs mb-6">one-time</p>
               <ul className="space-y-3 mb-8 flex-1">
                 {['24/7 Access to Facilities', 'Standard Gym Equipment', 'Locker Room Access', 'Month-to-Month'].map((feat, i) => (
                   <li key={i} className="flex items-center text-gray-300 font-sans text-sm">
@@ -284,15 +284,15 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
-              className="bg-primary p-8 flex flex-col relative shadow-[0_0_50px_rgba(255,107,0,0.15)]"
+              className="bg-primary p-5 flex flex-col relative shadow-[0_0_50px_rgba(255,107,0,0.15)]"
             >
               <div className="absolute top-0 right-0 bg-black text-white text-xs font-bold uppercase tracking-widest py-1 px-3 transform translate-x-2 -translate-y-2">
                 Most Chosen
               </div>
-              <h3 className="text-2xl font-display uppercase text-black mb-2">3 Months</h3>
-              <p className="text-black/80 mb-6 font-sans text-sm">Build the habit. Full access included.</p>
-              <div className="text-5xl font-display text-black mb-2">525<span className="text-lg text-black/60"> AED</span></div>
-              <p className="text-black/50 font-sans text-xs mb-8">175 AED/mo</p>
+              <h3 className="text-xl font-display uppercase text-black mb-2">3 Months</h3>
+              <p className="text-black/80 mb-4 font-sans text-xs">Build the habit. Full access included.</p>
+              <div className="text-4xl font-display text-black mb-1">525<span className="text-sm text-black/60"> AED</span></div>
+              <p className="text-black/50 font-sans text-xs mb-6">175 AED/mo</p>
               <ul className="space-y-3 mb-8 flex-1">
                 {['24/7 Access to Facilities', 'All Premium Equipment', 'Unlimited Group Classes', '1 PT Session per Month', 'Recovery Sauna Access'].map((feat, i) => (
                   <li key={i} className="flex items-center text-black font-sans font-medium text-sm">
@@ -311,12 +311,12 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
-              className="bg-background border border-border p-8 flex flex-col"
+              className="bg-background border border-border p-5 flex flex-col"
             >
-              <h3 className="text-2xl font-display uppercase text-white mb-2">6 Months</h3>
-              <p className="text-gray-400 mb-6 font-sans text-sm">Serious commitment, serious results.</p>
-              <div className="text-5xl font-display text-primary mb-2">945<span className="text-lg text-gray-500"> AED</span></div>
-              <p className="text-gray-500 font-sans text-xs mb-8">157.50 AED/mo</p>
+              <h3 className="text-xl font-display uppercase text-white mb-2">6 Months</h3>
+              <p className="text-gray-400 mb-4 font-sans text-xs">Serious commitment, serious results.</p>
+              <div className="text-4xl font-display text-primary mb-1">945<span className="text-sm text-gray-500"> AED</span></div>
+              <p className="text-gray-500 font-sans text-xs mb-6">157.50 AED/mo</p>
               <ul className="space-y-3 mb-8 flex-1">
                 {['24/7 Access to Facilities', 'All Premium Equipment', 'Unlimited Group Classes', '1 PT Session per Month', 'Recovery Sauna Access', 'Priority Booking'].map((feat, i) => (
                   <li key={i} className="flex items-center text-gray-300 font-sans text-sm">
@@ -335,15 +335,15 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.3 }}
-              className="bg-background border border-primary p-8 flex flex-col relative"
+              className="bg-background border border-primary p-5 flex flex-col relative"
             >
               <div className="absolute top-0 right-0 bg-primary text-black text-xs font-bold uppercase tracking-widest py-1 px-3 transform translate-x-2 -translate-y-2">
                 Best Value
               </div>
-              <h3 className="text-2xl font-display uppercase text-white mb-2">1 Year</h3>
-              <p className="text-gray-400 mb-6 font-sans text-sm">Go all in. Maximum savings, maximum gains.</p>
-              <div className="text-5xl font-display text-primary mb-2">1575<span className="text-lg text-gray-500"> AED</span></div>
-              <p className="text-gray-500 font-sans text-xs mb-8">131.25 AED/mo</p>
+              <h3 className="text-xl font-display uppercase text-white mb-2">1 Year</h3>
+              <p className="text-gray-400 mb-4 font-sans text-xs">Go all in. Maximum savings, maximum gains.</p>
+              <div className="text-4xl font-display text-primary mb-1">1575<span className="text-sm text-gray-500"> AED</span></div>
+              <p className="text-gray-500 font-sans text-xs mb-6">131.25 AED/mo</p>
               <ul className="space-y-3 mb-8 flex-1">
                 {['24/7 Access to Facilities', 'All Premium Equipment', 'Unlimited Group Classes', '2 PT Sessions per Month', 'Recovery Sauna Access', 'Priority Booking'].map((feat, i) => (
                   <li key={i} className="flex items-center text-gray-300 font-sans text-sm">
