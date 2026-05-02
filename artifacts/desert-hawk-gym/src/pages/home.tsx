@@ -18,7 +18,10 @@ import heroBg from "@/assets/images/hero.png";
 import trainer1 from "@/assets/images/trainer-wassim.jpg";
 import trainer2 from "@/assets/images/trainer-2.png";
 import trainer3 from "@/assets/images/trainer-3.png";
+import trainer4 from "@/assets/images/trainer-4.png";
 import facility1 from "@/assets/images/facility-1.png";
+import aboutHero from "@/assets/images/about-hero.png";
+import aboutOrigin from "@/assets/images/about-origin.png";
 import facility2 from "@/assets/images/facility-2.png";
 
 // --- ANIMATION VARIANTS ---
@@ -117,38 +120,69 @@ export default function Home() {
         </motion.div>
       </section>
 
-      {/* PHILOSOPHY SECTION */}
-      <section id="philosophy" className="py-32 px-6 md:px-12 bg-background relative">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
-          <motion.div 
+      {/* GYM GALLERY SECTION */}
+      <section id="gallery" className="py-32 px-6 md:px-12 bg-background">
+        <div className="max-w-7xl mx-auto">
+          <motion.div
             initial="hidden"
             whileInView="visible"
-            viewport={{ once: true, margin: "-100px" }}
-            variants={staggerContainer}
-          >
-            <motion.h2 variants={fadeInUp} className="text-primary text-sm font-sans font-bold uppercase tracking-[0.3em] mb-4">
-              The Crucible
-            </motion.h2>
-            <motion.h3 variants={fadeInUp} className="text-5xl md:text-7xl font-display leading-[0.9] mb-8 uppercase text-white">
-              We Don't Do <br/> Comfortable.
-            </motion.h3>
-            <motion.p variants={fadeInUp} className="text-gray-400 font-sans text-lg mb-8 leading-relaxed">
-              The desert doesn't care about your excuses. Here at Desert Hawk, we strip away the neon lights, the juice bars, and the distractions. What's left is raw iron, chalk, and the will to push past your limits. 
-            </motion.p>
-            <motion.p variants={fadeInUp} className="text-gray-400 font-sans text-lg mb-8 leading-relaxed">
-              Whether you're a seasoned lifter or stepping into the grit for the first time, you will find no judgment—only an expectation of absolute effort.
-            </motion.p>
-          </motion.div>
-          <motion.div 
-            initial={{ opacity: 0, x: 50 }}
-            whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="relative h-[600px] w-full"
+            variants={fadeInUp}
+            className="mb-16"
           >
-            <img src={facility1} alt="Gym floor" className="absolute inset-0 w-full h-full object-cover grayscale contrast-125 hover:grayscale-0 transition-all duration-700" />
-            <div className="absolute inset-0 border-2 border-primary translate-x-4 translate-y-4 -z-10" />
+            <h2 className="text-5xl md:text-7xl font-display uppercase text-white">Gym <span className="text-primary">Gallery</span></h2>
           </motion.div>
+
+          {/* Masonry-style grid */}
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+            {/* Large left */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0 }}
+              className="col-span-1 row-span-2 overflow-hidden"
+            >
+              <img src={facility1} alt="Gym floor" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '400px' }} />
+            </motion.div>
+
+            {/* Top middle */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}
+              className="overflow-hidden"
+            >
+              <img src={aboutHero} alt="Training area" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
+            </motion.div>
+
+            {/* Top right */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.15 }}
+              className="overflow-hidden"
+            >
+              <img src={facility2} alt="Power racks" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
+            </motion.div>
+
+            {/* Bottom middle */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}
+              className="overflow-hidden"
+            >
+              <img src={aboutOrigin} alt="Gym origin" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
+            </motion.div>
+
+            {/* Bottom right */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.25 }}
+              className="overflow-hidden"
+            >
+              <img src={trainer4} alt="Trainer" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
+            </motion.div>
+
+            {/* Bottom full-width strip */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}
+              className="col-span-2 md:col-span-3 overflow-hidden"
+            >
+              <img src={heroBg} alt="Gym hero" className="w-full object-cover object-center hover:scale-105 transition-transform duration-700" style={{ maxHeight: '260px' }} />
+            </motion.div>
+          </div>
         </div>
       </section>
 
