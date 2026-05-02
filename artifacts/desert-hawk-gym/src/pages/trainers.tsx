@@ -15,11 +15,11 @@ const fadeInUp = {
 const trainers = [
   {
     name: "Wassim Hassan",
-    role: "Head Coach / Powerlifting",
+    role: "Owner / Head Coach",
     img: trainer1,
-    bio: "A competitive powerlifter with over a decade of experience moving heavy iron. Wassim doesn't care about your excuses, only your next PR.",
-    specialties: ["Powerlifting", "Strength Programming", "Form Correction"],
-    certs: "IPF Certified Coach, ISSA Elite"
+    bio: "The man who built Desert Hawk from the ground up. IFBB Thailand Pro Overall champion and Mr. Olympia Amateur Overall winner. Wassim coaches in person across Dubai and runs an online programming roster for athletes worldwide. No shortcuts. Just results.",
+    specialties: ["Bodybuilding", "Contest Prep", "Online Coaching"],
+    certs: "IFBB Thailand Pro Overall · Mr. Olympia Amateur Overall · Personal Trainer (Dubai) · Online Coach"
   },
   {
     name: "Moaiad",
