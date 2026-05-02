@@ -6,6 +6,7 @@ import trainer1 from "@/assets/images/trainer-wassim.jpg";
 import trainer2 from "@/assets/images/trainer-elena.jpg";
 import trainer3 from "@/assets/images/trainer-marcus.jpg";
 import trainer4 from "@/assets/images/trainer-4.png";
+import trainer5 from "@/assets/images/trainer-3.png";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
@@ -44,6 +45,14 @@ const trainers = [
     bio: "Built for women, by a woman who knows what it takes. Yanal coaches female clients with patience, precision, and zero judgement, helping them build real strength, sculpt their physique, and own every rep with confidence.",
     specialties: ["Women's Strength", "Toning & Sculpting", "Confidence Coaching"],
     certs: "Certified Personal Trainer · Women's Fitness Specialist"
+  },
+  {
+    name: "Khodor",
+    role: "Personal & Private Coach",
+    img: trainer5,
+    bio: "Relentless work ethic, results that speak for themselves. Khodor is a certified professional coach who pushes his clients past plateaus with smart programming, brutal honesty, and unwavering support. Show up, put in the work, and watch what happens.",
+    specialties: ["Personal Training", "Private Coaching", "Custom Programs"],
+    certs: "Certified Professional Coach · Personal Training License"
   }
 ];
 
