@@ -52,7 +52,8 @@ const trainers = [
     img: trainer4,
     bio: "Built for women, by a woman who knows what it takes. Yanal coaches female clients with patience, precision, and zero judgement, helping them build real strength, sculpt their physique, and own every rep with confidence.",
     specialties: ["Women's Strength", "Toning & Sculpting", "Confidence Coaching"],
-    certs: "Certified Personal Trainer · Women's Fitness Specialist"
+    certs: "Certified Personal Trainer · Women's Fitness Specialist",
+    availability: "9:00 AM – 1:00 PM  ·  6:00 PM – 10:00 PM"
   }
 ];
 
@@ -140,6 +141,13 @@ export default function Trainers() {
                   <h5 className="text-white font-sans font-bold uppercase tracking-wider text-sm mb-2">Credentials</h5>
                   <p className="text-gray-500 font-sans">{trainer.certs}</p>
                 </div>
+
+                {trainer.availability && (
+                  <div className="mt-8 border-l-2 border-primary pl-4">
+                    <h5 className="text-white font-sans font-bold uppercase tracking-wider text-sm mb-2">Availability</h5>
+                    <p className="text-primary font-sans font-semibold tracking-wide">{trainer.availability}</p>
+                  </div>
+                )}
               </div>
             </motion.div>
           ))}
