@@ -39,20 +39,20 @@ const trainers = [
     certs: "Certified Professional Coach · Personal Training License"
   },
   {
-    name: "Yanal",
-    role: "Ladies Coach",
-    img: trainer4,
-    bio: "Built for women, by a woman who knows what it takes. Yanal coaches female clients with patience, precision, and zero judgement, helping them build real strength, sculpt their physique, and own every rep with confidence.",
-    specialties: ["Women's Strength", "Toning & Sculpting", "Confidence Coaching"],
-    certs: "Certified Personal Trainer · Women's Fitness Specialist"
-  },
-  {
     name: "Khodor",
     role: "Personal & Private Coach",
     img: trainer5,
     bio: "Relentless work ethic, results that speak for themselves. Khodor is a certified professional coach who pushes his clients past plateaus with smart programming, brutal honesty, and unwavering support. Show up, put in the work, and watch what happens.",
     specialties: ["Personal Training", "Private Coaching", "Custom Programs"],
     certs: "Certified Professional Coach · Personal Training License"
+  },
+  {
+    name: "Yanal",
+    role: "Ladies Coach",
+    img: trainer4,
+    bio: "Built for women, by a woman who knows what it takes. Yanal coaches female clients with patience, precision, and zero judgement, helping them build real strength, sculpt their physique, and own every rep with confidence.",
+    specialties: ["Women's Strength", "Toning & Sculpting", "Confidence Coaching"],
+    certs: "Certified Personal Trainer · Women's Fitness Specialist"
   }
 ];
 
