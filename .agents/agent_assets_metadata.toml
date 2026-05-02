@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "QsF6KH2u150-WhvSqgKpM"
@@ -72,3 +71,9 @@ id = "qzG9O_JD8Dqkt4OIAYT-G"
 uri = "file://artifacts/mockup-sandbox/public/images/neon-hero.png"
 type = "image"
 title = "Cyberpunk gym hero background"
+
+[[outputs]]
+id = "S9RAaeMKjQ5-0Aq8SykZ0"
+uri = "file://Desert_Hawk_Gym_Website_Proposal.pdf"
+type = "pdf"
+title = "Desert Hawk Gym — Sales Pitch & Pricing PDF"

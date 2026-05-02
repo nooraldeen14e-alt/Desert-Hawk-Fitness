@@ -6,13 +6,16 @@
   "scripts": {
     "hello": "tsx ./src/hello.ts",
     "seed-products": "tsx ./src/seed-products.ts",
+    "generate-sales-pitch": "tsx ./src/generate-sales-pitch.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
+    "pdfkit": "^0.18.0",
     "stripe": "*"
   },
   "devDependencies": {
     "@types/node": "catalog:",
+    "@types/pdfkit": "^0.17.6",
     "tsx": "catalog:"
   }
 }
