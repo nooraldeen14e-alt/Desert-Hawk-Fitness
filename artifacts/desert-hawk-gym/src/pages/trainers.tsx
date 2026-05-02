@@ -23,11 +23,11 @@ const trainers = [
   },
   {
     name: "Moaiad",
-    role: "HIIT & Conditioning",
+    role: "Personal & Private Coach",
     img: trainer2,
-    bio: "Moaiad's workouts are designed to break you down and build an unbreakable engine. His circuits are legendary for their intensity.",
-    specialties: ["HIIT", "Endurance", "Functional Movement"],
-    certs: "CrossFit L2, NASM CPT"
+    bio: "One-on-one focus, zero distractions. Moaiad runs personal and private coaching sessions tailored to each client — whether you're building serious size, cutting hard, or training in total privacy. Every program is built around you.",
+    specialties: ["Personal Training", "Private Coaching", "Tailored Programming"],
+    certs: "Certified Personal Coach · Private Training Specialist"
   },
   {
     name: "Mohammad Malla",
