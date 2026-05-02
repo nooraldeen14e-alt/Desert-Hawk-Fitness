@@ -127,6 +127,15 @@ export default function Contact() {
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             />
+            {/* Custom orange pin overlay */}
+            <div className="absolute inset-0 pointer-events-none flex items-center justify-center" style={{ paddingBottom: '8%' }}>
+              <div className="flex flex-col items-center">
+                <svg width="36" height="44" viewBox="0 0 36 44" fill="none" xmlns="http://www.w3.org/2000/svg" style={{ filter: 'drop-shadow(0 4px 8px rgba(0,0,0,0.5))' }}>
+                  <path d="M18 0C8.059 0 0 8.059 0 18c0 13.5 18 26 18 26S36 31.5 36 18C36 8.059 27.941 0 18 0z" fill="#F97316"/>
+                  <circle cx="18" cy="18" r="7" fill="white"/>
+                </svg>
+              </div>
+            </div>
           </motion.div>
 
         </div>
