@@ -28,7 +28,8 @@ const trainers = [
     img: trainer2,
     bio: "One-on-one focus, zero distractions. Moaiad is a certified professional coach running personal and private sessions tailored to each client, whether you're building serious size, cutting hard, or training in total privacy. Every program is built around you.",
     specialties: ["Personal Training", "Private Coaching", "Custom Programs"],
-    certs: "Certified Professional Coach · Personal Training License"
+    certs: "Certified Professional Coach · Personal Training License",
+    availability: "8:00 AM – 5:00 PM"
   },
   {
     name: "Mohammad Malla",
