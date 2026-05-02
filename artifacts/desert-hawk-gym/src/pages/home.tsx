@@ -250,7 +250,7 @@ export default function Home() {
             {[
               { name: "Wassim Hassan", role: "Powerlifting Coach", img: trainer1 },
               { name: "Moaiad", role: "HIIT & Conditioning", img: trainer2 },
-              { name: "Marcus Thorne", role: "Combat Specialist", img: trainer3 }
+              { name: "Mohammad Malla", role: "Combat Specialist", img: trainer3 }
             ].map((trainer, i) => (
               <motion.div 
                 key={i}

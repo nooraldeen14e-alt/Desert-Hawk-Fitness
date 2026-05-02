@@ -30,10 +30,10 @@ const trainers = [
     certs: "CrossFit L2, NASM CPT"
   },
   {
-    name: "Marcus Thorne",
+    name: "Mohammad Malla",
     role: "Combat Specialist",
     img: trainer3,
-    bio: "Former amateur MMA fighter who brings the aggression of the cage to the gym floor. Marcus teaches striking with precision and power.",
+    bio: "Former amateur MMA fighter who brings the aggression of the cage to the gym floor. Mohammad teaches striking with precision and power.",
     specialties: ["Boxing", "Muay Thai", "Combat Conditioning"],
     certs: "USA Boxing Coach, ACE CPT"
   },
