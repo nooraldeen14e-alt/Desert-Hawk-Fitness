@@ -36,7 +36,8 @@ const trainers = [
     img: trainer3,
     bio: "Sharp eye, no compromises. Mohammad is a certified professional coach who works with clients privately and one-on-one, dialing in technique, structure, and discipline. Whether you're a beginner finding your footing or chasing a stage, he builds the plan around your goal.",
     specialties: ["Personal Training", "Private Coaching", "Custom Programs"],
-    certs: "Certified Professional Coach · Personal Training License"
+    certs: "Certified Professional Coach · Personal Training License",
+    availability: "5:00 PM – 2:00 AM"
   },
   {
     name: "Khodor",
