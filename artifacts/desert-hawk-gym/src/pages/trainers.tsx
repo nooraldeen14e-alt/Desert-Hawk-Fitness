@@ -25,9 +25,9 @@ const trainers = [
     name: "Moaiad",
     role: "Personal & Private Coach",
     img: trainer2,
-    bio: "One-on-one focus, zero distractions. Moaiad runs personal and private coaching sessions tailored to each client — whether you're building serious size, cutting hard, or training in total privacy. Every program is built around you.",
-    specialties: ["Personal Training", "Private Coaching", "Tailored Programming"],
-    certs: "Certified Personal Coach · Private Training Specialist"
+    bio: "One-on-one focus, zero distractions. Moaiad is a certified professional coach running personal and private sessions tailored to each client — whether you're building serious size, cutting hard, or training in total privacy. Every program is built around you.",
+    specialties: ["Personal Training", "Private Coaching", "Custom Programs"],
+    certs: "Certified Professional Coach · Personal Training License"
   },
   {
     name: "Mohammad Malla",
