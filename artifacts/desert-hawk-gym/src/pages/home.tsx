@@ -16,7 +16,7 @@ const PLANS = [
 
 import heroBg from "@/assets/images/hero.png";
 import trainer1 from "@/assets/images/trainer-wassim.jpg";
-import trainer2 from "@/assets/images/trainer-2.png";
+import trainer2 from "@/assets/images/trainer-elena.jpg";
 import trainer3 from "@/assets/images/trainer-3.png";
 import trainer4 from "@/assets/images/trainer-4.png";
 import facility1 from "@/assets/images/facility-1.png";
