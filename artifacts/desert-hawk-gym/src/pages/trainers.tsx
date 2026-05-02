@@ -38,10 +38,10 @@ const trainers = [
     certs: "Certified Professional Coach · Personal Training License"
   },
   {
-    name: "Sarah Vane",
+    name: "Yanal",
     role: "Strength & Hypertrophy",
     img: trainer4,
-    bio: "Sarah focuses on structural balance, muscle growth, and bulletproofing the body against injury. She turns weak points into weapons.",
+    bio: "Yanal focuses on structural balance, muscle growth, and bulletproofing the body against injury. He turns weak points into weapons.",
     specialties: ["Bodybuilding", "Rehabilitation", "Biomechanics"],
     certs: "CSCS, NSCA Certified"
   }
