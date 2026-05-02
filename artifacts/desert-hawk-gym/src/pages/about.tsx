@@ -6,6 +6,11 @@ import facility1 from "@/assets/images/facility-1.png";
 import facility2 from "@/assets/images/facility-2.png";
 import aboutHero from "@/assets/images/about-hero.png";
 import aboutOrigin from "@/assets/images/about-origin.png";
+import trainer1 from "@/assets/images/trainer-wassim.jpg";
+import trainer2 from "@/assets/images/trainer-2.png";
+import trainer3 from "@/assets/images/trainer-3.png";
+import trainer4 from "@/assets/images/trainer-4.png";
+import heroBg from "@/assets/images/hero.png";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
@@ -101,40 +106,63 @@ export default function About() {
         </div>
       </section>
 
-      {/* PHILOSOPHY VALUES */}
-      <section className="py-32 px-6 md:px-12 bg-background relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-1/2 h-full bg-primary/5 blur-[150px] -z-10 rounded-full" />
+      {/* GYM GALLERY */}
+      <section className="py-32 px-6 md:px-12 bg-background">
         <div className="max-w-7xl mx-auto">
-          <motion.div 
+          <motion.div
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeInUp}
-            className="mb-20"
+            className="mb-16"
           >
-            <h2 className="text-5xl md:text-7xl font-display uppercase text-white">Our <span className="text-primary">Philosophy</span></h2>
+            <h2 className="text-5xl md:text-7xl font-display uppercase text-white">Gym <span className="text-primary">Gallery</span></h2>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[
-              { title: "Discipline", desc: "Motivation is fleeting. Discipline is absolute. Show up, especially when you don't want to." },
-              { title: "Strength", desc: "Physical power breeds mental fortitude. We lift heavy to make life feel lighter." },
-              { title: "Endurance", desc: "The ability to withstand the storm. We push past the point where others break." },
-              { title: "Brotherhood", desc: "No one survives the desert alone. We suffer together, and we grow together." }
-            ].map((value, i) => (
-              <motion.div 
-                key={i}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.15, duration: 0.6 }}
-                className="border border-border p-8 hover:border-primary transition-colors duration-300"
-              >
-                <div className="text-5xl font-display text-primary mb-6 opacity-50">{String(i + 1).padStart(2, '0')}</div>
-                <h4 className="text-2xl font-display uppercase text-white mb-4">{value.title}</h4>
-                <p className="text-gray-400 font-sans">{value.desc}</p>
-              </motion.div>
-            ))}
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+            {/* Tall left column */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0 }}
+              className="row-span-2 overflow-hidden"
+            >
+              <img src={facility1} alt="Gym floor" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '420px' }} />
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}
+              className="overflow-hidden"
+            >
+              <img src={aboutHero} alt="Training area" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '205px' }} />
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.15 }}
+              className="overflow-hidden"
+            >
+              <img src={facility2} alt="Power racks" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '205px' }} />
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}
+              className="overflow-hidden"
+            >
+              <img src={aboutOrigin} alt="Gym origin" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '205px' }} />
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.25 }}
+              className="overflow-hidden"
+            >
+              <img src={trainer4} alt="Trainer" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '205px' }} />
+            </motion.div>
+
+            {/* Wide bottom strip */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}
+              className="col-span-2 md:col-span-3 overflow-hidden"
+            >
+              <img src={heroBg} alt="Desert Hawk Gym" className="w-full object-cover object-center hover:scale-105 transition-transform duration-700" style={{ maxHeight: '260px' }} />
+            </motion.div>
           </div>
         </div>
       </section>
