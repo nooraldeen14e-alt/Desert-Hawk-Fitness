@@ -249,7 +249,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { name: "Wassim Hassan", role: "Powerlifting Coach", img: trainer1 },
-              { name: "Elena Reyes", role: "HIIT & Conditioning", img: trainer2 },
+              { name: "Moaiad", role: "HIIT & Conditioning", img: trainer2 },
               { name: "Marcus Thorne", role: "Combat Specialist", img: trainer3 }
             ].map((trainer, i) => (
               <motion.div 

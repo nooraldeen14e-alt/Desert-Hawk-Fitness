@@ -12,10 +12,10 @@ const fadeInUp = {
 };
 
 const classes = [
-  { time: "06:00 AM", name: "Sunrise Mobility", duration: "45 Min", trainer: "Elena Reyes", intensity: "Low" },
-  { time: "07:00 AM", name: "Hawk HIIT", duration: "60 Min", trainer: "Elena Reyes", intensity: "Extreme" },
+  { time: "06:00 AM", name: "Sunrise Mobility", duration: "45 Min", trainer: "Moaiad", intensity: "Low" },
+  { time: "07:00 AM", name: "Hawk HIIT", duration: "60 Min", trainer: "Moaiad", intensity: "Extreme" },
   { time: "12:00 PM", name: "Power Hour", duration: "60 Min", trainer: "Wassim Hassan", intensity: "High" },
-  { time: "04:30 PM", name: "Conditioning Circuit", duration: "45 Min", trainer: "Elena Reyes", intensity: "Medium" },
+  { time: "04:30 PM", name: "Conditioning Circuit", duration: "45 Min", trainer: "Moaiad", intensity: "Medium" },
   { time: "06:00 PM", name: "Iron Forge", duration: "90 Min", trainer: "Wassim Hassan", intensity: "High" },
   { time: "07:30 PM", name: "Combat Conditioning", duration: "60 Min", trainer: "Marcus Thorne", intensity: "Extreme" },
   { time: "08:30 PM", name: "Hypertrophy 101", duration: "60 Min", trainer: "Wassim Hassan", intensity: "High" },

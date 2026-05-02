@@ -22,10 +22,10 @@ const trainers = [
     certs: "IPF Certified Coach, ISSA Elite"
   },
   {
-    name: "Elena Reyes",
+    name: "Moaiad",
     role: "HIIT & Conditioning",
     img: trainer2,
-    bio: "Elena's workouts are designed to break you down and build an unbreakable engine. Her circuits are legendary for their intensity.",
+    bio: "Moaiad's workouts are designed to break you down and build an unbreakable engine. His circuits are legendary for their intensity.",
     specialties: ["HIIT", "Endurance", "Functional Movement"],
     certs: "CrossFit L2, NASM CPT"
   },
