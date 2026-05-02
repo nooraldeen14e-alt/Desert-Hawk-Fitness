@@ -39,11 +39,11 @@ const trainers = [
   },
   {
     name: "Yanal",
-    role: "Strength & Hypertrophy",
+    role: "Ladies Coach",
     img: trainer4,
-    bio: "Yanal focuses on structural balance, muscle growth, and bulletproofing the body against injury. He turns weak points into weapons.",
-    specialties: ["Bodybuilding", "Rehabilitation", "Biomechanics"],
-    certs: "CSCS, NSCA Certified"
+    bio: "Built for women, by a woman who knows what it takes. Yanal coaches female clients with patience, precision, and zero judgement, helping them build real strength, sculpt their physique, and own every rep with confidence.",
+    specialties: ["Women's Strength", "Toning & Sculpting", "Confidence Coaching"],
+    certs: "Certified Personal Trainer · Women's Fitness Specialist"
   }
 ];
 
