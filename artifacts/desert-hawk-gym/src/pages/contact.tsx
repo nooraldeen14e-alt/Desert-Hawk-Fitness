@@ -29,13 +29,13 @@ export default function Contact() {
       <SiteNav />
 
       {/* HEADER SECTION */}
-      <section className="relative pt-40 pb-20 px-6 md:px-12 bg-background">
+      <section className="relative pt-28 pb-10 md:pt-40 md:pb-20 px-6 md:px-12 bg-background">
         <div className="max-w-7xl mx-auto text-center">
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-6xl md:text-[8rem] leading-none font-display uppercase tracking-tighter text-white mb-6"
+            className="text-5xl md:text-[8rem] leading-none font-display uppercase tracking-tighter text-white mb-6"
           >
             Enter the <span className="text-primary italic">Fire</span>
           </motion.h1>

@@ -61,7 +61,7 @@ export default function Trainers() {
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
-            className="text-6xl md:text-[8rem] leading-none font-display uppercase tracking-tighter text-white mb-6"
+            className="text-5xl md:text-[8rem] leading-none font-display uppercase tracking-tighter text-white mb-6"
           >
             The <span className="text-primary italic">Alphas</span>
           </motion.h1>

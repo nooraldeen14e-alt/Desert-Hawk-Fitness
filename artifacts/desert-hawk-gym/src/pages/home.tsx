@@ -74,12 +74,12 @@ export default function Home() {
             className="leading-none font-display uppercase text-white mb-6"
           >
             <span
-              className="block text-6xl md:text-8xl tracking-widest"
+              className="block text-5xl md:text-8xl tracking-widest"
               style={{ WebkitTextStroke: "2px white", color: "transparent" }}
             >
               Start Your
             </span>
-            <span className="block text-7xl md:text-[9rem] tracking-tight">
+            <span className="block text-6xl md:text-[9rem] tracking-tight">
               Journey{" "}
               <span className="text-primary">Today</span>
             </span>
@@ -100,7 +100,7 @@ export default function Home() {
             <Button
               size="lg"
               onClick={() => document.getElementById("pricing")?.scrollIntoView({ behavior: "smooth" })}
-              className="rounded-none bg-primary hover:bg-white hover:text-black text-white font-display text-2xl tracking-widest px-12 py-8 uppercase transition-all duration-300 group"
+              className="rounded-none bg-primary hover:bg-white hover:text-black text-white font-display text-xl md:text-2xl tracking-widest px-8 md:px-12 py-6 md:py-8 uppercase transition-all duration-300 group"
             >
               Join Us!
               <ArrowRight className="ml-2 w-6 h-6 group-hover:translate-x-2 transition-transform" />
@@ -304,7 +304,7 @@ export default function Home() {
             <p className="text-gray-400 mt-4 max-w-xl mx-auto font-sans text-lg">Straightforward pricing. No hidden fees. Just sweat.</p>
           </motion.div>
 
-          <div className="grid grid-cols-4 gap-4 max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-7xl mx-auto">
             {/* 1 Month */}
             <motion.div
               initial={{ opacity: 0, y: 30 }}

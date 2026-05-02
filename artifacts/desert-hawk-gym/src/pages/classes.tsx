@@ -47,7 +47,7 @@ export default function Classes() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
-            className="text-6xl md:text-[8rem] leading-none font-display uppercase tracking-tighter text-white mb-6 drop-shadow-2xl"
+            className="text-5xl md:text-[8rem] leading-none font-display uppercase tracking-tighter text-white mb-6 drop-shadow-2xl"
           >
             The <span className="text-primary italic">Trial</span>
           </motion.h1>
@@ -66,12 +66,12 @@ export default function Classes() {
       <section className="py-20 px-6 md:px-12 bg-background relative">
         <div className="max-w-7xl mx-auto">
           {/* Days Navigation */}
-          <div className="flex flex-wrap gap-4 mb-16 border-b border-border pb-6">
+          <div className="flex gap-4 mb-16 border-b border-border pb-6 overflow-x-auto scrollbar-hide -mx-6 px-6 md:mx-0 md:px-0">
             {days.map((day) => (
               <button
                 key={day}
                 onClick={() => setActiveDay(day)}
-                className={`text-xl font-display uppercase tracking-wider transition-colors duration-300 ${
+                className={`text-xl font-display uppercase tracking-wider transition-colors duration-300 shrink-0 ${
                   activeDay === day ? "text-primary" : "text-gray-600 hover:text-white"
                 }`}
               >
