@@ -260,7 +260,7 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0 }}
-              className="group bg-background border border-border p-5 flex flex-col transition-colors duration-300 hover:bg-primary hover:border-primary cursor-pointer"
+              className="group bg-background border border-border p-5 flex flex-col transition-all duration-300 hover:bg-primary hover:border-primary hover:scale-105 cursor-pointer"
             >
               <h3 className="text-xl font-display uppercase text-white group-hover:text-black mb-2 transition-colors duration-300">1 Month</h3>
               <p className="text-gray-400 group-hover:text-black/70 mb-4 font-sans text-xs transition-colors duration-300">Kick things off. No commitment required.</p>
@@ -284,7 +284,7 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
-              className="group bg-background border border-border p-5 flex flex-col relative transition-colors duration-300 hover:bg-primary hover:border-primary cursor-pointer"
+              className="group bg-background border border-border p-5 flex flex-col relative transition-all duration-300 hover:bg-primary hover:border-primary hover:scale-105 cursor-pointer"
             >
               <div className="absolute top-0 right-0 bg-primary group-hover:bg-black text-black group-hover:text-white text-xs font-bold uppercase tracking-widest py-1 px-3 transform translate-x-2 -translate-y-2 transition-colors duration-300">
                 Most Chosen
@@ -311,7 +311,7 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.2 }}
-              className="group bg-background border border-border p-5 flex flex-col transition-colors duration-300 hover:bg-primary hover:border-primary cursor-pointer"
+              className="group bg-background border border-border p-5 flex flex-col transition-all duration-300 hover:bg-primary hover:border-primary hover:scale-105 cursor-pointer"
             >
               <h3 className="text-xl font-display uppercase text-white group-hover:text-black mb-2 transition-colors duration-300">6 Months</h3>
               <p className="text-gray-400 group-hover:text-black/70 mb-4 font-sans text-xs transition-colors duration-300">Serious commitment, serious results.</p>
@@ -335,7 +335,7 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.3 }}
-              className="group bg-background border border-primary p-5 flex flex-col relative transition-colors duration-300 hover:bg-primary cursor-pointer"
+              className="group bg-background border border-primary p-5 flex flex-col relative transition-all duration-300 hover:bg-primary hover:scale-105 cursor-pointer"
             >
               <div className="absolute top-0 right-0 bg-primary group-hover:bg-black text-black group-hover:text-white text-xs font-bold uppercase tracking-widest py-1 px-3 transform translate-x-2 -translate-y-2 transition-colors duration-300">
                 Best Value
