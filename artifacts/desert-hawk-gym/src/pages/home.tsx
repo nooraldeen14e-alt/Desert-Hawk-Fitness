@@ -253,7 +253,7 @@ export default function Home() {
             <p className="text-gray-400 mt-4 max-w-xl mx-auto font-sans text-lg">Straightforward pricing. No hidden fees. Just sweat.</p>
           </motion.div>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-7xl mx-auto">
+          <div className="grid grid-cols-4 gap-4 max-w-7xl mx-auto">
             {/* 1 Month */}
             <motion.div
               initial={{ opacity: 0, y: 30 }}
