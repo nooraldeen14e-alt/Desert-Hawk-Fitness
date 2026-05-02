@@ -186,7 +186,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* PROGRAMS SECTION */}
+      {/* CHAMPIONSHIP SECTION */}
       <section id="programs" className="py-32 bg-secondary relative overflow-hidden">
         <div className="absolute top-0 right-0 w-1/2 h-full bg-primary/5 blur-[150px] -z-10 rounded-full" />
         <div className="max-w-7xl mx-auto px-6 md:px-12">
@@ -195,36 +195,27 @@ export default function Home() {
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeInUp}
-            className="mb-20 md:text-center"
+            className="mb-12 md:text-center"
           >
-            <h2 className="text-5xl md:text-7xl font-display uppercase text-white">Choose Your <span className="text-primary">Trial</span></h2>
+            <h2 className="text-5xl md:text-7xl font-display uppercase text-white">
+              <span className="text-primary">Championship</span>
+            </h2>
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {[
-              { title: "Iron Forge", desc: "Pure strength. Powerlifting, olympic lifting, and strongman training in a dedicated gritty environment.", icon: "01" },
-              { title: "Sandstorm HIIT", desc: "High-intensity conditioning designed to break you down and build you back up with unmatched endurance.", icon: "02" },
-              { title: "Predator Combat", desc: "Boxing, Muay Thai, and MMA conditioning. Sharp, focused, and aggressive striking mechanics.", icon: "03" }
-            ].map((prog, i) => (
-              <motion.div 
-                key={i}
-                initial={{ opacity: 0, y: 30 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.2, duration: 0.6 }}
-                className="group border border-border bg-background p-10 relative overflow-hidden hover:border-primary transition-colors duration-300 cursor-pointer"
-              >
-                <div className="absolute top-0 right-0 p-6 text-6xl font-display text-muted opacity-20 group-hover:text-primary group-hover:opacity-10 transition-all duration-500">
-                  {prog.icon}
-                </div>
-                <h3 className="text-3xl font-display uppercase text-white mb-4 relative z-10 group-hover:text-primary transition-colors">{prog.title}</h3>
-                <p className="text-gray-400 font-sans relative z-10">{prog.desc}</p>
-                <div className="mt-8 flex items-center text-primary font-bold uppercase tracking-wider text-sm relative z-10">
-                  Explore <ChevronRight className="w-4 h-4 ml-1 group-hover:translate-x-2 transition-transform" />
-                </div>
-              </motion.div>
-            ))}
-          </div>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6 }}
+            className="max-w-3xl mx-auto md:text-center border-l-4 md:border-l-0 md:border-t-4 border-primary pl-6 md:pl-0 md:pt-8"
+          >
+            <p className="text-xl md:text-2xl text-gray-300 font-sans leading-relaxed">
+              We host <span className="text-primary font-semibold">championships from time to time</span> for our members and the wider community.
+            </p>
+            <p className="mt-6 text-base md:text-lg text-gray-500 font-sans uppercase tracking-[0.2em]">
+              Stay tuned · Further notice coming soon
+            </p>
+          </motion.div>
         </div>
       </section>
 
