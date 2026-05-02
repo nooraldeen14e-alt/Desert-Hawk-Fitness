@@ -63,7 +63,7 @@ export default function Trainers() {
             transition={{ duration: 0.8, ease: "easeOut" }}
             className="text-5xl md:text-[8rem] leading-none font-display uppercase tracking-tighter text-white mb-6"
           >
-            The <span className="text-primary italic">Alphas</span>
+            The <span className="text-primary italic">Coaches</span>
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 20 }}

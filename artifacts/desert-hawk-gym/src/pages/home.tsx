@@ -238,7 +238,7 @@ export default function Home() {
               viewport={{ once: true }}
               variants={fadeInUp}
             >
-              <h2 className="text-5xl md:text-7xl font-display uppercase text-white">The <span className="text-primary">Alphas</span></h2>
+              <h2 className="text-5xl md:text-7xl font-display uppercase text-white">The <span className="text-primary">Coaches</span></h2>
               <p className="text-gray-400 mt-4 max-w-xl font-sans text-lg">They don't count reps, they count effort. Meet the apex predators of Desert Hawk.</p>
             </motion.div>
             <Button variant="outline" className="rounded-none border-primary text-primary hover:bg-primary hover:text-black uppercase font-bold tracking-widest">
