@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
-import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Loader2 } from "lucide-react";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
@@ -15,13 +15,37 @@ const fadeInUp = {
 
 export default function Contact() {
   const { toast } = useToast();
+  const [submitting, setSubmitting] = useState(false);
+  const [form, setForm] = useState({ name: "", email: "", message: "" });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    toast({
-      title: "Message Received",
-      description: "We'll be in touch. Keep training.",
-    });
+    if (submitting) return;
+    setSubmitting(true);
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}));
+        throw new Error(data.error || "Failed to send message");
+      }
+      toast({
+        title: "Message Sent",
+        description: "We got it. Expect a reply soon. Keep training.",
+      });
+      setForm({ name: "", email: "", message: "" });
+    } catch (err: any) {
+      toast({
+        title: "Couldn't Send Message",
+        description: err.message || "Please try again or call us directly.",
+        variant: "destructive",
+      });
+    } finally {
+      setSubmitting(false);
+    }
   };
 
   return (
@@ -93,18 +117,48 @@ export default function Contact() {
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div className="space-y-2">
                   <label className="text-xs font-sans font-bold uppercase tracking-widest text-gray-400">Name</label>
-                  <Input required className="bg-background border-border text-white rounded-none focus-visible:ring-primary h-12" />
+                  <Input
+                    required
+                    value={form.name}
+                    onChange={(e) => setForm({ ...form, name: e.target.value })}
+                    disabled={submitting}
+                    className="bg-background border-border text-white rounded-none focus-visible:ring-primary h-12"
+                  />
                 </div>
                 <div className="space-y-2">
                   <label className="text-xs font-sans font-bold uppercase tracking-widest text-gray-400">Email</label>
-                  <Input type="email" required className="bg-background border-border text-white rounded-none focus-visible:ring-primary h-12" />
+                  <Input
+                    type="email"
+                    required
+                    value={form.email}
+                    onChange={(e) => setForm({ ...form, email: e.target.value })}
+                    disabled={submitting}
+                    className="bg-background border-border text-white rounded-none focus-visible:ring-primary h-12"
+                  />
                 </div>
                 <div className="space-y-2">
                   <label className="text-xs font-sans font-bold uppercase tracking-widest text-gray-400">Message</label>
-                  <Textarea required className="bg-background border-border text-white rounded-none focus-visible:ring-primary min-h-[120px]" />
+                  <Textarea
+                    required
+                    value={form.message}
+                    onChange={(e) => setForm({ ...form, message: e.target.value })}
+                    disabled={submitting}
+                    className="bg-background border-border text-white rounded-none focus-visible:ring-primary min-h-[120px]"
+                  />
                 </div>
-                <Button type="submit" className="w-full rounded-none bg-primary text-black hover:bg-white font-display text-xl tracking-widest uppercase py-6">
-                  Send Message
+                <Button
+                  type="submit"
+                  disabled={submitting}
+                  className="w-full rounded-none bg-primary text-black hover:bg-white font-display text-xl tracking-widest uppercase py-6 disabled:opacity-60"
+                >
+                  {submitting ? (
+                    <span className="inline-flex items-center gap-3">
+                      <Loader2 className="w-5 h-5 animate-spin" />
+                      Sending…
+                    </span>
+                  ) : (
+                    "Send Message"
+                  )}
                 </Button>
               </form>
             </div>
