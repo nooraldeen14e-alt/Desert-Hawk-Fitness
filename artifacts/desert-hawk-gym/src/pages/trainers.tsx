@@ -40,11 +40,11 @@ const trainers = [
   },
   {
     name: "Khodor",
-    role: "Personal & Private Coach",
+    role: "Karate · CrossFit · Swimming",
     img: trainer5,
-    bio: "Relentless work ethic, results that speak for themselves. Khodor is a certified professional coach who pushes his clients past plateaus with smart programming, brutal honesty, and unwavering support. Show up, put in the work, and watch what happens.",
-    specialties: ["Personal Training", "Private Coaching", "Custom Programs"],
-    certs: "Certified Professional Coach · Personal Training License"
+    bio: "Three disciplines, one relentless coach. Khodor trains clients in karate, CrossFit, and swimming, blending striking technique, full-body conditioning, and water-based endurance into one complete athlete. Whether you want to fight, lift, or swim, he'll get you there.",
+    specialties: ["Karate", "CrossFit", "Swimming Lessons"],
+    certs: "Certified Karate Instructor · CrossFit Coach · Certified Swimming Instructor"
   },
   {
     name: "Yanal",
