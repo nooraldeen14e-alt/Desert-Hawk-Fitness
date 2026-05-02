@@ -284,23 +284,23 @@ export default function Home() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.1 }}
-              className="group bg-primary p-5 flex flex-col relative shadow-[0_0_50px_rgba(255,107,0,0.15)] hover:shadow-none transition-all duration-300 cursor-pointer hover:scale-[1.02]"
+              className="group bg-background border border-border p-5 flex flex-col relative transition-colors duration-300 hover:bg-primary hover:border-primary cursor-pointer"
             >
-              <div className="absolute top-0 right-0 bg-black text-white text-xs font-bold uppercase tracking-widest py-1 px-3 transform translate-x-2 -translate-y-2">
+              <div className="absolute top-0 right-0 bg-primary group-hover:bg-black text-black group-hover:text-white text-xs font-bold uppercase tracking-widest py-1 px-3 transform translate-x-2 -translate-y-2 transition-colors duration-300">
                 Most Chosen
               </div>
-              <h3 className="text-xl font-display uppercase text-black mb-2">3 Months</h3>
-              <p className="text-black/80 mb-4 font-sans text-xs">Build the habit. Full access included.</p>
-              <div className="text-4xl font-display text-black mb-1">525<span className="text-sm text-black/60"> AED</span></div>
-              <p className="text-black/50 font-sans text-xs mb-6">175 AED/mo</p>
+              <h3 className="text-xl font-display uppercase text-white group-hover:text-black mb-2 transition-colors duration-300">3 Months</h3>
+              <p className="text-gray-400 group-hover:text-black/70 mb-4 font-sans text-xs transition-colors duration-300">Build the habit. Full access included.</p>
+              <div className="text-4xl font-display text-primary group-hover:text-black mb-1 transition-colors duration-300">525<span className="text-sm text-gray-500 group-hover:text-black/60"> AED</span></div>
+              <p className="text-gray-500 group-hover:text-black/60 font-sans text-xs mb-6 transition-colors duration-300">175 AED/mo</p>
               <ul className="space-y-3 mb-8 flex-1">
                 {['24/7 Access to Facilities', 'All Premium Equipment', 'Unlimited Group Classes', '1 PT Session per Month', 'Recovery Sauna Access'].map((feat, i) => (
-                  <li key={i} className="flex items-center text-black font-sans font-medium text-sm">
-                    <ChevronRight className="w-4 h-4 text-black mr-2 flex-shrink-0" /> {feat}
+                  <li key={i} className="flex items-center text-gray-300 group-hover:text-black font-sans text-sm transition-colors duration-300">
+                    <ChevronRight className="w-4 h-4 text-primary group-hover:text-black mr-2 flex-shrink-0 transition-colors duration-300" /> {feat}
                   </li>
                 ))}
               </ul>
-              <Button className="w-full rounded-none bg-black text-white hover:bg-white hover:text-black uppercase font-bold tracking-widest py-5 border-2 border-black transition-colors">
+              <Button variant="outline" className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black group-hover:bg-black/10 uppercase font-bold tracking-widest py-5 transition-colors duration-300">
                 Select Plan
               </Button>
             </motion.div>
