@@ -114,34 +114,36 @@ export default function Trainers() {
               variants={fadeInUp}
               className={`flex flex-col ${i % 2 !== 0 ? 'md:flex-row-reverse' : 'md:flex-row'} items-center gap-12 md:gap-24`}
             >
-              {/* Image */}
+              {/* Image (+ optional Video beside it) */}
               <div className="w-full md:w-1/2 relative group">
-                <div className="relative h-[600px] overflow-hidden border border-border">
-                  <img 
-                    src={trainer.img} 
-                    alt={trainer.name} 
-                    className="w-full h-full object-cover filter grayscale contrast-125 group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60" />
-                </div>
-                {trainer.video && (
-                  <div className="mt-6 relative overflow-hidden border border-border">
-                    <video
-                      src={trainer.video}
-                      autoPlay
-                      muted
-                      loop
-                      playsInline
-                      controls
-                      className="w-full h-auto object-cover"
+                <div className={`flex gap-3 ${trainer.video ? '' : ''}`}>
+                  <div className={`relative h-[600px] overflow-hidden border border-border ${trainer.video ? 'w-1/2' : 'w-full'}`}>
+                    <img 
+                      src={trainer.img} 
+                      alt={trainer.name} 
+                      className="w-full h-full object-cover filter grayscale contrast-125 group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
                     />
-                    {trainer.videoLabel && (
-                      <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none">
-                        {trainer.videoLabel}
-                      </div>
-                    )}
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60" />
                   </div>
-                )}
+                  {trainer.video && (
+                    <div className="w-1/2 relative h-[600px] overflow-hidden border border-border bg-black">
+                      <video
+                        src={trainer.video}
+                        autoPlay
+                        muted
+                        loop
+                        playsInline
+                        controls
+                        className="w-full h-full object-cover"
+                      />
+                      {trainer.videoLabel && (
+                        <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
+                          {trainer.videoLabel}
+                        </div>
+                      )}
+                    </div>
+                  )}
+                </div>
                 {/* Decorative Elements */}
                 <div className="absolute -bottom-6 -right-6 text-8xl font-display text-primary opacity-20 pointer-events-none">
                   0{i + 1}
