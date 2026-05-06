@@ -7,6 +7,7 @@ import trainer2 from "@/assets/images/trainer-elena.jpg";
 import trainer3 from "@/assets/images/trainer-marcus.jpg";
 import trainer4 from "@/assets/images/trainer-4.png";
 import trainer5 from "@/assets/images/trainer-khodor.jpg";
+import trainer6 from "@/assets/images/trainer-mohammad.jpg";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
@@ -56,6 +57,14 @@ const trainers = [
     specialties: ["Women's Strength", "Toning & Sculpting", "Confidence Coaching"],
     certs: "Certified Personal Trainer · Women's Fitness Specialist",
     availability: "9:00 AM – 1:00 PM  ·  6:00 PM – 10:00 PM"
+  },
+  {
+    name: "Mohammad",
+    role: "Boxing & Conditioning Coach",
+    img: trainer6,
+    bio: "Power, precision, and pure intensity. Mohammad leads boxing and conditioning sessions that build real fighting skill alongside elite-level fitness. From beginners learning their first jab to athletes sharpening their game, he coaches every round with focus and fire.",
+    specialties: ["Boxing", "Conditioning", "Pad Work"],
+    certs: "Certified Boxing Coach · Strength & Conditioning Specialist"
   }
 ];
 
