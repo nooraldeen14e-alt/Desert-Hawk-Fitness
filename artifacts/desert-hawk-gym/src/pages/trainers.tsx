@@ -9,6 +9,7 @@ import trainer4 from "@/assets/images/trainer-4.png";
 import trainer5 from "@/assets/images/trainer-khodor.jpg";
 import trainer6 from "@/assets/images/trainer-mohammad.jpg";
 import mohammadBoxingVideo from "@/assets/videos/mohammad-boxing.mp4";
+import wassimCreatineVideo from "@/assets/videos/wassim-creatine.mp4";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
@@ -22,7 +23,9 @@ const trainers = [
     img: trainer1,
     bio: "The man who built Desert Hawk from the ground up. IFBB Thailand Pro Overall champion and Mr. Olympia Amateur Overall winner. Wassim coaches in person across Dubai and runs an online programming roster for athletes worldwide. No shortcuts. Just results.",
     specialties: ["Bodybuilding", "Contest Prep", "Online Coaching"],
-    certs: "IFBB Thailand Pro Overall · Mr. Olympia Amateur Overall · Personal Trainer (Dubai) · Online Coach"
+    certs: "IFBB Thailand Pro Overall · Mr. Olympia Amateur Overall · Personal Trainer (Dubai) · Online Coach",
+    video: wassimCreatineVideo,
+    videoLabel: "On Creatine"
   },
   {
     name: "Moaiad",
@@ -66,7 +69,8 @@ const trainers = [
     bio: "14× World Champion in Syria. Power, precision, and pure intensity. Mohammad brings championship-level boxing experience to every session, coaching fighters and beginners alike. From your first jab to your hundredth round, he's already been where you're trying to go.",
     specialties: ["Boxing", "Sparring", "Pad Work"],
     certs: "14× World Champion (Syria) · Certified Boxing Coach",
-    video: mohammadBoxingVideo
+    video: mohammadBoxingVideo,
+    videoLabel: "In Action"
   }
 ];
 
@@ -133,7 +137,7 @@ export default function Trainers() {
                       className="w-full h-auto object-cover"
                     />
                     <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none">
-                      In Action
+                      {trainer.videoLabel ?? "In Action"}
                     </div>
                   </div>
                 )}
