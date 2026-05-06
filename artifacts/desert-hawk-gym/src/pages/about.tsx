@@ -11,8 +11,10 @@ import trainer2 from "@/assets/images/trainer-2.png";
 import trainer3 from "@/assets/images/trainer-3.png";
 import trainer4 from "@/assets/images/trainer-4.png";
 import heroBg from "@/assets/images/hero.png";
+import swimmingPool from "@/assets/images/swimming-pool.jpg";
 import wassimCreatineVideo from "@/assets/videos/wassim-creatine.mp4";
 import gymActionVideo from "@/assets/videos/gym-action.mp4";
+import boxingVideo from "@/assets/videos/mohammad-boxing.mp4";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
@@ -168,23 +170,51 @@ export default function About() {
             <h2 className="text-5xl md:text-7xl font-display uppercase text-white">Gym <span className="text-primary">Gallery</span></h2>
           </motion.div>
 
-          {/* Real gym media only — gym action video centered */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="max-w-md mx-auto relative overflow-hidden border border-border bg-black"
-          >
-            <video
-              src={gymActionVideo}
-              autoPlay
-              muted
-              loop
-              playsInline
-              className="w-full h-auto block"
-            />
-          </motion.div>
+          {/* Real gym media */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+            {/* Swimming Pool */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0 }}
+              className="overflow-hidden"
+            >
+              <img src={swimmingPool} alt="Swimming pool" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '500px', maxHeight: '500px' }} />
+            </motion.div>
+
+            {/* Boxing video */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}
+              className="overflow-hidden relative bg-black"
+            >
+              <video
+                src={boxingVideo}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full h-full object-cover"
+                style={{ minHeight: '500px', maxHeight: '500px' }}
+              />
+              <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
+                Boxing
+              </div>
+            </motion.div>
+
+            {/* Gym action video */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}
+              className="overflow-hidden relative bg-black"
+            >
+              <video
+                src={gymActionVideo}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full h-full object-cover"
+                style={{ minHeight: '500px', maxHeight: '500px' }}
+              />
+            </motion.div>
+          </div>
         </div>
       </section>
 
