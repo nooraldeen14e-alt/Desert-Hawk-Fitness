@@ -346,11 +346,9 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Link href="/contact">
-                <Button variant="outline" className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black group-hover:bg-black/10 uppercase font-bold tracking-widest py-5 transition-colors duration-300">
-                  Enquire
-                </Button>
-              </Link>
+              <Button variant="outline" className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black hover:text-black hover:bg-transparent uppercase font-bold tracking-widest py-5 transition-colors duration-300 cursor-default">
+                Enquire
+              </Button>
             </motion.div>
 
             {/* 3 Months */}
@@ -375,11 +373,9 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Link href="/contact">
-                <Button variant="outline" className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black group-hover:bg-black/10 uppercase font-bold tracking-widest py-5 transition-colors duration-300">
-                  Enquire
-                </Button>
-              </Link>
+              <Button variant="outline" className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black hover:text-black hover:bg-transparent uppercase font-bold tracking-widest py-5 transition-colors duration-300 cursor-default">
+                Enquire
+              </Button>
             </motion.div>
 
             {/* 6 Months */}
@@ -401,11 +397,9 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Link href="/contact">
-                <Button variant="outline" className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black group-hover:bg-black/10 uppercase font-bold tracking-widest py-5 transition-colors duration-300">
-                  Enquire
-                </Button>
-              </Link>
+              <Button variant="outline" className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black hover:text-black hover:bg-transparent uppercase font-bold tracking-widest py-5 transition-colors duration-300 cursor-default">
+                Enquire
+              </Button>
             </motion.div>
 
             {/* 1 Year */}
@@ -430,11 +424,9 @@ export default function Home() {
                   </li>
                 ))}
               </ul>
-              <Link href="/contact">
-                <Button variant="outline" className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black group-hover:bg-black/10 uppercase font-bold tracking-widest py-5 transition-colors duration-300">
-                  Enquire
-                </Button>
-              </Link>
+              <Button variant="outline" className="w-full rounded-none border-primary group-hover:border-black text-primary group-hover:text-black hover:text-black hover:bg-transparent uppercase font-bold tracking-widest py-5 transition-colors duration-300 cursor-default">
+                Enquire
+              </Button>
             </motion.div>
           </div>
         </div>
