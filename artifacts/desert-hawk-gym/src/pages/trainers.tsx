@@ -62,9 +62,9 @@ const trainers = [
     name: "Mohammad",
     role: "Boxing & Conditioning Coach",
     img: trainer6,
-    bio: "Power, precision, and pure intensity. Mohammad leads boxing and conditioning sessions that build real fighting skill alongside elite-level fitness. From beginners learning their first jab to athletes sharpening their game, he coaches every round with focus and fire.",
+    bio: "14× World Champion in Syria. Power, precision, and pure intensity. Mohammad brings championship-level experience to every session, coaching boxing and conditioning for fighters and beginners alike. From your first jab to your hundredth round, he's already been where you're trying to go.",
     specialties: ["Boxing", "Conditioning", "Pad Work"],
-    certs: "Certified Boxing Coach · Strength & Conditioning Specialist"
+    certs: "14× World Champion (Syria) · Certified Boxing Coach · Strength & Conditioning Specialist"
   }
 ];
 
