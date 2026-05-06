@@ -20,19 +20,91 @@ type ClassEntry = {
   audience?: string;
 };
 
-const classes: ClassEntry[] = [
-  { time: "09:00 AM", name: "Swimming — Ladies", duration: "60 Min", trainer: "Yanal", intensity: "Medium", audience: "Ladies Only" },
-  { time: "11:00 AM", name: "Karate", duration: "60 Min", trainer: "Khodor", intensity: "High" },
-  { time: "04:00 PM", name: "Swimming — Gents", duration: "60 Min", trainer: "Khodor", intensity: "Medium", audience: "Gents Only" },
-  { time: "06:00 PM", name: "Boxing", duration: "60 Min", trainer: "Mohammad Malla", intensity: "Extreme" },
-  { time: "07:30 PM", name: "Karate", duration: "60 Min", trainer: "Khodor", intensity: "High" },
-  { time: "09:00 PM", name: "Boxing", duration: "60 Min", trainer: "Mohammad Malla", intensity: "Extreme" },
+type DayName =
+  | "Saturday"
+  | "Sunday"
+  | "Monday"
+  | "Tuesday"
+  | "Wednesday"
+  | "Thursday"
+  | "Friday";
+
+const days: DayName[] = [
+  "Saturday",
+  "Sunday",
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
 ];
 
-const days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+const swimMen = (time: string): ClassEntry => ({
+  time,
+  name: "Swimming Pool",
+  duration: "60 Min",
+  trainer: "Khodor",
+  intensity: "Medium",
+  audience: "Gents Only",
+});
+const swimKids = (time: string): ClassEntry => ({
+  time,
+  name: "Swimming Pool",
+  duration: "60 Min",
+  trainer: "Sahar",
+  intensity: "Low",
+  audience: "Kids",
+});
+const swimLadies = (time: string): ClassEntry => ({
+  time,
+  name: "Swimming Pool",
+  duration: "60 Min",
+  trainer: "Sahar",
+  intensity: "Medium",
+  audience: "Ladies Only",
+});
+const karate: ClassEntry = {
+  time: "6:00 PM",
+  name: "Karate",
+  duration: "60 Min",
+  trainer: "Khodor",
+  intensity: "High",
+};
+
+const schedule: Record<DayName, ClassEntry[]> = {
+  Saturday: [swimMen("3:00 PM"), swimMen("4:00 PM")],
+  Sunday: [
+    swimMen("4:00 PM"),
+    swimMen("5:00 PM"),
+    karate,
+    swimKids("6:00 PM"),
+    swimKids("7:00 PM"),
+    swimLadies("8:00 PM"),
+  ],
+  Monday: [swimMen("4:00 PM"), swimMen("5:00 PM")],
+  Tuesday: [
+    swimMen("4:00 PM"),
+    swimMen("5:00 PM"),
+    karate,
+    swimKids("6:00 PM"),
+    swimKids("7:00 PM"),
+    swimLadies("8:00 PM"),
+  ],
+  Wednesday: [swimMen("4:00 PM"), swimMen("5:00 PM")],
+  Thursday: [
+    swimMen("4:00 PM"),
+    swimMen("5:00 PM"),
+    karate,
+    swimKids("6:00 PM"),
+    swimKids("7:00 PM"),
+    swimLadies("8:00 PM"),
+  ],
+  Friday: [],
+};
 
 export default function Classes() {
-  const [activeDay, setActiveDay] = React.useState("Monday");
+  const [activeDay, setActiveDay] = React.useState<DayName>("Saturday");
+  const todays = schedule[activeDay];
 
   return (
     <div className="min-h-screen bg-background text-foreground overflow-hidden selection:bg-primary selection:text-white">
@@ -89,49 +161,92 @@ export default function Classes() {
           </div>
 
           {/* Schedule List */}
-          <div className="space-y-4">
-            {classes.map((cls, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.05, duration: 0.4 }}
-                className="group flex flex-col md:flex-row items-start md:items-center justify-between border border-border p-6 md:p-8 bg-secondary hover:border-primary transition-colors duration-300"
-              >
-                <div className="flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-16 w-full md:w-auto mb-6 md:mb-0">
-                  <div className="text-3xl md:text-5xl font-display text-primary whitespace-nowrap min-w-[180px]">
-                    {cls.time}
-                  </div>
-                  <div>
-                    <h3 className="text-2xl md:text-4xl font-display uppercase text-white mb-2 group-hover:text-primary transition-colors">
-                      {cls.name}
-                    </h3>
-                    <div className="flex flex-wrap gap-4 text-sm font-sans text-gray-400 uppercase tracking-wider font-semibold">
-                      <span>{cls.duration}</span>
-                      <span className="text-gray-600">•</span>
-                      <span>{cls.trainer}</span>
-                      <span className="text-gray-600">•</span>
-                      <span className={cls.intensity === "Extreme" ? "text-red-500" : cls.intensity === "High" ? "text-orange-500" : "text-yellow-500"}>
-                        {cls.intensity} Intensity
-                      </span>
-                      {cls.audience && (
-                        <>
-                          <span className="text-gray-600">•</span>
-                          <span className="text-primary">{cls.audience}</span>
-                        </>
-                      )}
+          {todays.length === 0 ? (
+            <motion.div
+              key={activeDay}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 0.4 }}
+              className="border border-border bg-secondary p-12 text-center"
+            >
+              <h3 className="text-3xl md:text-4xl font-display uppercase text-white mb-3">
+                Rest Day
+              </h3>
+              <p className="text-gray-400 font-sans text-lg">
+                No scheduled classes on {activeDay}. Open gym still available for members.
+              </p>
+            </motion.div>
+          ) : (
+            <div className="space-y-4">
+              {todays.map((cls, i) => (
+                <motion.div
+                  key={`${activeDay}-${i}`}
+                  initial={{ opacity: 0, y: 20 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: i * 0.05, duration: 0.4 }}
+                  className="group flex flex-col md:flex-row items-start md:items-center justify-between border border-border p-6 md:p-8 bg-secondary hover:border-primary transition-colors duration-300"
+                >
+                  <div className="flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-16 w-full md:w-auto mb-6 md:mb-0">
+                    <div className="text-3xl md:text-5xl font-display text-primary whitespace-nowrap min-w-[180px]">
+                      {cls.time}
+                    </div>
+                    <div>
+                      <h3 className="text-2xl md:text-4xl font-display uppercase text-white mb-2 group-hover:text-primary transition-colors">
+                        {cls.name}
+                      </h3>
+                      <div className="flex flex-wrap gap-4 text-sm font-sans text-gray-400 uppercase tracking-wider font-semibold">
+                        <span>{cls.duration}</span>
+                        <span className="text-gray-600">•</span>
+                        <span>Coach {cls.trainer}</span>
+                        <span className="text-gray-600">•</span>
+                        <span
+                          className={
+                            cls.intensity === "Extreme"
+                              ? "text-red-500"
+                              : cls.intensity === "High"
+                              ? "text-orange-500"
+                              : cls.intensity === "Medium"
+                              ? "text-yellow-500"
+                              : "text-green-500"
+                          }
+                        >
+                          {cls.intensity} Intensity
+                        </span>
+                        {cls.audience && (
+                          <>
+                            <span className="text-gray-600">•</span>
+                            <span className="text-primary">{cls.audience}</span>
+                          </>
+                        )}
+                      </div>
                     </div>
                   </div>
-                </div>
 
-                <Link href="/contact" className="w-full md:w-auto">
-                  <Button className="rounded-none bg-transparent border-2 border-primary text-primary hover:bg-primary hover:text-black font-display text-xl tracking-widest px-8 py-6 uppercase transition-all duration-300 shrink-0 w-full md:w-auto">
-                    Book Spot
-                  </Button>
-                </Link>
-              </motion.div>
-            ))}
-          </div>
+                  <Link href="/contact" className="w-full md:w-auto">
+                    <Button className="rounded-none bg-transparent border-2 border-primary text-primary hover:bg-primary hover:text-black font-display text-xl tracking-widest px-8 py-6 uppercase transition-all duration-300 shrink-0 w-full md:w-auto">
+                      Book Spot
+                    </Button>
+                  </Link>
+                </motion.div>
+              ))}
+            </div>
+          )}
+
+          {/* Boxing note */}
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeInUp}
+            className="mt-12 border-l-4 border-primary bg-secondary p-6 md:p-8"
+          >
+            <h3 className="text-2xl font-display uppercase text-white mb-2">
+              Boxing <span className="text-primary">— By Appointment</span>
+            </h3>
+            <p className="text-gray-400 font-sans">
+              Boxing sessions are arranged directly with the coach. Contact us to book your slot.
+            </p>
+          </motion.div>
 
           {/* Intro & CTA */}
           <motion.div
@@ -141,7 +256,9 @@ export default function Classes() {
             variants={fadeInUp}
             className="mt-24 text-center max-w-3xl mx-auto"
           >
-            <h2 className="text-4xl font-display uppercase text-white mb-6">Open Gym <span className="text-primary">Always Available</span></h2>
+            <h2 className="text-4xl font-display uppercase text-white mb-6">
+              Open Gym <span className="text-primary">Always Available</span>
+            </h2>
             <p className="text-gray-400 font-sans text-lg mb-10 leading-relaxed">
               When classes aren't running, the floor is yours. Our facility is accessible to members for autonomous training. No excuses.
             </p>
