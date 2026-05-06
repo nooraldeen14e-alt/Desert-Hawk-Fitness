@@ -90,7 +90,17 @@ export default function About() {
             transition={{ duration: 0.8 }}
             className="relative h-[600px] w-full order-2 md:order-1"
           >
-            <img src={aboutOrigin} alt="Chalked hands" className="absolute inset-0 w-full h-full object-cover grayscale contrast-125" />
+            <div className="absolute inset-0 bg-secondary border border-border flex flex-col items-center justify-center text-center px-8 overflow-hidden">
+              {/* Decorative diagonal stripes */}
+              <div className="absolute inset-0 opacity-[0.07] pointer-events-none" style={{ backgroundImage: 'repeating-linear-gradient(45deg, #f97316 0 2px, transparent 2px 18px)' }} />
+              <span className="text-primary text-xs font-sans font-bold uppercase tracking-[0.4em] mb-4 relative">Coming Soon</span>
+              <h4 className="text-4xl md:text-5xl font-display uppercase text-white leading-[0.95] relative">
+                Photos<br/><span className="text-primary">In Progress</span>
+              </h4>
+              <p className="text-gray-500 font-sans text-sm mt-6 max-w-xs relative">
+                Our official gym photoshoot is on the way. Check back soon to see the Hawk in full detail.
+              </p>
+            </div>
             <div className="absolute inset-0 border-2 border-primary -translate-x-4 translate-y-4 -z-10" />
           </motion.div>
           <motion.div 
