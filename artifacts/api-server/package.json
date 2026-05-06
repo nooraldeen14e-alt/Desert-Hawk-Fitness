@@ -19,8 +19,6 @@
     "pino": "^9",
     "pino-http": "^10",
     "resend": "^6.12.2",
-    "stripe": "*",
-    "stripe-replit-sync": "*",
     "zod": "catalog:"
   },
   "devDependencies": {
