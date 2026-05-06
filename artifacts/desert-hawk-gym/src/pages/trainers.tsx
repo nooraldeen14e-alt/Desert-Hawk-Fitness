@@ -8,6 +8,7 @@ import trainer3 from "@/assets/images/trainer-marcus.jpg";
 import trainer4 from "@/assets/images/trainer-yanal.jpg";
 import trainer5 from "@/assets/images/trainer-khodor.jpg";
 import trainer6 from "@/assets/images/trainer-mohammad.jpg";
+import mohammadBoxingVideo from "@/assets/videos/mohammad-boxing.mp4";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
@@ -64,7 +65,8 @@ const trainers = [
     img: trainer6,
     bio: "14× World Champion in Syria. Power, precision, and pure intensity. Mohammad brings championship-level boxing experience to every session, coaching fighters and beginners alike. From your first jab to your hundredth round, he's already been where you're trying to go.",
     specialties: ["Boxing", "Sparring", "Pad Work"],
-    certs: "14× World Champion (Syria) · Certified Boxing Coach"
+    certs: "14× World Champion (Syria) · Certified Boxing Coach",
+    video: mohammadBoxingVideo
   }
 ];
 
@@ -119,6 +121,22 @@ export default function Trainers() {
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60" />
                 </div>
+                {trainer.video && (
+                  <div className="mt-6 relative overflow-hidden border border-border">
+                    <video
+                      src={trainer.video}
+                      autoPlay
+                      muted
+                      loop
+                      playsInline
+                      controls
+                      className="w-full h-auto object-cover"
+                    />
+                    <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none">
+                      In Action
+                    </div>
+                  </div>
+                )}
                 {/* Decorative Elements */}
                 <div className="absolute -bottom-6 -right-6 text-8xl font-display text-primary opacity-20 pointer-events-none">
                   0{i + 1}
