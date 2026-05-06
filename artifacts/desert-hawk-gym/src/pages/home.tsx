@@ -27,6 +27,7 @@ import swimmingPool from "@/assets/images/swimming-pool.jpg";
 import boxingVideo from "@/assets/videos/mohammad-boxing.mp4";
 import gymActionVideo from "@/assets/videos/gym-action.mp4";
 import gymActionVideo2 from "@/assets/videos/gym-action-2.mp4";
+import gymActionVideo3 from "@/assets/videos/gym-action-3.mp4";
 
 // --- ANIMATION VARIANTS ---
 const fadeInUp = {
@@ -138,7 +139,7 @@ export default function Home() {
           </motion.div>
 
           {/* Real gym media only */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
             {/* Swimming Pool */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0 }}
@@ -185,10 +186,26 @@ export default function Home() {
             {/* Gym action video 2 */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}
-              className="overflow-hidden relative bg-black"
+              className="overflow-hidden relative bg-black md:col-span-1"
             >
               <video
                 src={gymActionVideo2}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full h-full object-cover"
+                style={{ minHeight: '500px', maxHeight: '500px' }}
+              />
+            </motion.div>
+
+            {/* Gym action video 3 */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.4 }}
+              className="overflow-hidden relative bg-black md:col-span-2"
+            >
+              <video
+                src={gymActionVideo3}
                 autoPlay
                 muted
                 loop
