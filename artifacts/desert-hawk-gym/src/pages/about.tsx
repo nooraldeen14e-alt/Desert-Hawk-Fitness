@@ -101,7 +101,7 @@ export default function About() {
             variants={staggerContainer}
           >
             <motion.h3 variants={fadeInUp} className="text-5xl md:text-7xl font-display leading-[0.9] mb-8 uppercase text-white">
-              The <br/><span className="text-primary">Origin</span>
+              Our <br/><span className="text-primary">Story</span>
             </motion.h3>
             <motion.p variants={fadeInUp} className="text-gray-400 font-sans text-lg mb-6 leading-relaxed">
               It started with a simple idea: training should be hard. It shouldn't be comfortable. The modern fitness industry has softened the edges of what it means to truly push the human body.
