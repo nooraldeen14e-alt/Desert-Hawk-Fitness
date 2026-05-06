@@ -197,9 +197,6 @@ export default function About() {
                 className="w-full h-full object-cover"
                 style={{ minHeight: '500px', maxHeight: '500px' }}
               />
-              <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
-                Boxing
-              </div>
             </motion.div>
 
             {/* Gym action video */}
