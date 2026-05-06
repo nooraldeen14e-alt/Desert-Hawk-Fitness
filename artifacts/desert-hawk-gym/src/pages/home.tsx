@@ -152,12 +152,24 @@ export default function Home() {
               <img src={aboutHero} alt="Training area" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
             </motion.div>
 
-            {/* Top right */}
+            {/* Right column — Vertical Boxing video (spans 2 rows) */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.15 }}
-              className="overflow-hidden"
+              className="col-span-1 row-span-2 overflow-hidden relative bg-black"
             >
-              <img src={facility2} alt="Power racks" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
+              <video
+                src={boxingVideo}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full h-full object-cover"
+                style={{ minHeight: '400px' }}
+              />
+              <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
+                Boxing · Live
+              </div>
+              <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
             </motion.div>
 
             {/* Bottom middle */}
@@ -168,31 +180,12 @@ export default function Home() {
               <img src={aboutOrigin} alt="Gym origin" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
             </motion.div>
 
-            {/* Bottom right */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.25 }}
-              className="overflow-hidden"
-            >
-              <img src={trainer4} alt="Trainer" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
-            </motion.div>
-
-            {/* Bottom full-width strip — Boxing video */}
+            {/* Bottom full-width strip */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}
-              className="col-span-2 md:col-span-3 overflow-hidden relative"
+              className="col-span-2 md:col-span-3 overflow-hidden"
             >
-              <video
-                src={boxingVideo}
-                autoPlay
-                muted
-                loop
-                playsInline
-                className="w-full object-cover object-center"
-                style={{ maxHeight: '420px' }}
-              />
-              <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none">
-                Boxing · Live
-              </div>
+              <img src={heroBg} alt="Gym hero" className="w-full object-cover object-center hover:scale-105 transition-transform duration-700" style={{ maxHeight: '260px' }} />
             </motion.div>
           </div>
         </div>
