@@ -5,7 +5,7 @@ import { SiteFooter } from "@/components/site-footer";
 import trainer1 from "@/assets/images/trainer-wassim.jpg";
 import trainer2 from "@/assets/images/trainer-elena.jpg";
 import trainer3 from "@/assets/images/trainer-marcus.jpg";
-import trainer4 from "@/assets/images/trainer-4.png";
+import trainer4 from "@/assets/images/trainer-yanal.jpg";
 import trainer5 from "@/assets/images/trainer-khodor.jpg";
 import trainer6 from "@/assets/images/trainer-mohammad.jpg";
 
