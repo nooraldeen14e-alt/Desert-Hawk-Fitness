@@ -167,7 +167,7 @@ export default function Home() {
                 style={{ minHeight: '400px' }}
               />
               <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
-                Boxing · Live
+                Boxing
               </div>
               <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
             </motion.div>
