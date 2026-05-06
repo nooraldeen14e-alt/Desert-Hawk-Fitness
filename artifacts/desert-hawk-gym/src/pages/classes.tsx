@@ -213,20 +213,6 @@ export default function Classes() {
                         <span>{cls.duration}</span>
                         <span className="text-gray-600">•</span>
                         <span>Coach {cls.trainer}</span>
-                        <span className="text-gray-600">•</span>
-                        <span
-                          className={
-                            cls.intensity === "Extreme"
-                              ? "text-red-500"
-                              : cls.intensity === "High"
-                              ? "text-orange-500"
-                              : cls.intensity === "Medium"
-                              ? "text-yellow-500"
-                              : "text-green-500"
-                          }
-                        >
-                          {cls.intensity} Intensity
-                        </span>
                       </div>
                     </div>
                   </div>
