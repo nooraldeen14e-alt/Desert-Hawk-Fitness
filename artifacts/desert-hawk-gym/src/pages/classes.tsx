@@ -210,8 +210,6 @@ export default function Classes() {
                         )}
                       </div>
                       <div className="flex flex-wrap gap-4 text-sm font-sans text-gray-400 uppercase tracking-wider font-semibold">
-                        <span>{cls.duration}</span>
-                        <span className="text-gray-600">•</span>
                         <span>Coach {cls.trainer}</span>
                       </div>
                     </div>
