@@ -104,10 +104,13 @@ export default function About() {
               Our <br/><span className="text-primary">Story</span>
             </motion.h3>
             <motion.p variants={fadeInUp} className="text-gray-400 font-sans text-lg mb-6 leading-relaxed">
-              It started with a simple idea: training should be hard. It shouldn't be comfortable. The modern fitness industry has softened the edges of what it means to truly push the human body.
+              Desert Hawk wasn't built to be another gym. It was built to be a home for the people who refuse to coast — the early risers, the last-rep grinders, the ones who walk in tired and walk out unbreakable. In a city that never stops moving, we created a place where the only thing that matters when you step inside is the work you're about to do.
             </motion.p>
             <motion.p variants={fadeInUp} className="text-gray-400 font-sans text-lg mb-6 leading-relaxed">
-              Desert Hawk was founded by athletes who wanted a space where the only metric that mattered was effort. We took a raw space in the Tiger Building on Al Taawun St, filled it with the heaviest, most resilient equipment we could find, and opened the doors to those willing to do the work.
+              The hawk is a symbol of this land — patient, sharp-eyed, and relentless once it commits. That's the standard we hold ourselves to. We brought together champions, coaches, and everyday fighters under one roof in Sharjah, and gave them serious iron, real expertise, and a community that pushes harder than any algorithm ever will.
+            </motion.p>
+            <motion.p variants={fadeInUp} className="text-gray-400 font-sans text-lg mb-6 leading-relaxed">
+              You won't find shortcuts here. No filters, no fluff, no excuses. Just honest sweat, heavy weights, and people who want to see you become the strongest version of yourself. Whether you're chasing a stage, a title, or the simple discipline of showing up — this is your nest. Welcome to the Hawk.
             </motion.p>
           </motion.div>
         </div>
