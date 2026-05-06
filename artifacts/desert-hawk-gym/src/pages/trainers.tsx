@@ -23,7 +23,8 @@ const trainers = [
     img: trainer1,
     bio: "The man who built Desert Hawk from the ground up. IFBB Thailand Pro Overall champion and Mr. Olympia Amateur Overall winner. Wassim coaches in person across Dubai and runs an online programming roster for athletes worldwide. No shortcuts. Just results.",
     specialties: ["Bodybuilding", "Contest Prep", "Online Coaching"],
-    certs: "IFBB Thailand Pro Overall · Mr. Olympia Amateur Overall · Personal Trainer (Dubai) · Online Coach"
+    certs: "IFBB Thailand Pro Overall · Mr. Olympia Amateur Overall · Personal Trainer (Dubai) · Online Coach",
+    video: gymActionVideo
   },
   {
     name: "Moaiad",
@@ -101,32 +102,6 @@ export default function Trainers() {
         </div>
       </section>
 
-      {/* FEATURED GYM VIDEO */}
-      <section className="py-16 px-6 md:px-12 bg-background">
-        <div className="max-w-md mx-auto">
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="relative overflow-hidden border border-border bg-black"
-          >
-            <video
-              src={gymActionVideo}
-              autoPlay
-              muted
-              loop
-              playsInline
-              className="w-full h-auto block"
-            />
-            <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
-              Inside Desert Hawk
-            </div>
-            <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent pointer-events-none" />
-          </motion.div>
-        </div>
-      </section>
-
       {/* ROSTER SECTION */}
       <section className="py-24 px-6 md:px-12 bg-background">
         <div className="max-w-7xl mx-auto flex flex-col gap-32">
@@ -160,9 +135,11 @@ export default function Trainers() {
                       controls
                       className="w-full h-auto object-cover"
                     />
-                    <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none">
-                      {trainer.videoLabel ?? "In Action"}
-                    </div>
+                    {trainer.videoLabel && (
+                      <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none">
+                        {trainer.videoLabel}
+                      </div>
+                    )}
                   </div>
                 )}
                 {/* Decorative Elements */}
