@@ -23,6 +23,7 @@ import facility1 from "@/assets/images/facility-1.png";
 import aboutHero from "@/assets/images/about-hero.png";
 import aboutOrigin from "@/assets/images/about-origin.png";
 import facility2 from "@/assets/images/facility-2.png";
+import boxingVideo from "@/assets/videos/mohammad-boxing.mp4";
 
 // --- ANIMATION VARIANTS ---
 const fadeInUp = {
@@ -175,12 +176,23 @@ export default function Home() {
               <img src={trainer4} alt="Trainer" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
             </motion.div>
 
-            {/* Bottom full-width strip */}
+            {/* Bottom full-width strip — Boxing video */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}
-              className="col-span-2 md:col-span-3 overflow-hidden"
+              className="col-span-2 md:col-span-3 overflow-hidden relative"
             >
-              <img src={heroBg} alt="Gym hero" className="w-full object-cover object-center hover:scale-105 transition-transform duration-700" style={{ maxHeight: '260px' }} />
+              <video
+                src={boxingVideo}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full object-cover object-center"
+                style={{ maxHeight: '420px' }}
+              />
+              <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none">
+                Boxing · Live
+              </div>
             </motion.div>
           </div>
         </div>
