@@ -14,6 +14,7 @@ import heroBg from "@/assets/images/hero.png";
 import swimmingPool from "@/assets/images/swimming-pool.jpg";
 import wassimCreatineVideo from "@/assets/videos/wassim-creatine.mp4";
 import gymActionVideo from "@/assets/videos/gym-action.mp4";
+import gymActionVideo2 from "@/assets/videos/gym-action-2.mp4";
 import boxingVideo from "@/assets/videos/mohammad-boxing.mp4";
 
 const fadeInUp = {
@@ -171,7 +172,7 @@ export default function About() {
           </motion.div>
 
           {/* Real gym media */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             {/* Swimming Pool */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0 }}
@@ -206,6 +207,22 @@ export default function About() {
             >
               <video
                 src={gymActionVideo}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full h-full object-cover"
+                style={{ minHeight: '500px', maxHeight: '500px' }}
+              />
+            </motion.div>
+
+            {/* Gym action video 2 */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}
+              className="overflow-hidden relative bg-black"
+            >
+              <video
+                src={gymActionVideo2}
                 autoPlay
                 muted
                 loop
