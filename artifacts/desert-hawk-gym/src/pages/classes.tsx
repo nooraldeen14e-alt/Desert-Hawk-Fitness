@@ -41,7 +41,7 @@ const days: DayName[] = [
 
 const swimMen = (time: string): ClassEntry => ({
   time,
-  name: "Swimming Pool",
+  name: "Swimming Pool — Gents",
   duration: "60 Min",
   trainer: "Khodor",
   intensity: "Medium",
@@ -49,7 +49,7 @@ const swimMen = (time: string): ClassEntry => ({
 });
 const swimKids = (time: string): ClassEntry => ({
   time,
-  name: "Swimming Pool",
+  name: "Swimming Pool — Kids",
   duration: "60 Min",
   trainer: "Sahar",
   intensity: "Low",
@@ -57,7 +57,7 @@ const swimKids = (time: string): ClassEntry => ({
 });
 const swimLadies = (time: string): ClassEntry => ({
   time,
-  name: "Swimming Pool",
+  name: "Swimming Pool — Ladies",
   duration: "60 Min",
   trainer: "Sahar",
   intensity: "Medium",
@@ -191,9 +191,24 @@ export default function Classes() {
                       {cls.time}
                     </div>
                     <div>
-                      <h3 className="text-2xl md:text-4xl font-display uppercase text-white mb-2 group-hover:text-primary transition-colors">
-                        {cls.name}
-                      </h3>
+                      <div className="flex flex-wrap items-center gap-3 mb-3">
+                        <h3 className="text-2xl md:text-4xl font-display uppercase text-white group-hover:text-primary transition-colors">
+                          {cls.name}
+                        </h3>
+                        {cls.audience && (
+                          <span
+                            className={`inline-block px-3 py-1.5 font-display text-xs md:text-sm uppercase tracking-widest font-bold ${
+                              cls.audience === "Ladies Only"
+                                ? "bg-pink-500 text-black"
+                                : cls.audience === "Gents Only"
+                                ? "bg-primary text-black"
+                                : "bg-blue-400 text-black"
+                            }`}
+                          >
+                            {cls.audience}
+                          </span>
+                        )}
+                      </div>
                       <div className="flex flex-wrap gap-4 text-sm font-sans text-gray-400 uppercase tracking-wider font-semibold">
                         <span>{cls.duration}</span>
                         <span className="text-gray-600">•</span>
@@ -212,12 +227,6 @@ export default function Classes() {
                         >
                           {cls.intensity} Intensity
                         </span>
-                        {cls.audience && (
-                          <>
-                            <span className="text-gray-600">•</span>
-                            <span className="text-primary">{cls.audience}</span>
-                          </>
-                        )}
                       </div>
                     </div>
                   </div>
