@@ -11,6 +11,7 @@ import trainer2 from "@/assets/images/trainer-2.png";
 import trainer3 from "@/assets/images/trainer-3.png";
 import trainer4 from "@/assets/images/trainer-4.png";
 import heroBg from "@/assets/images/hero.png";
+import wassimCreatineVideo from "@/assets/videos/wassim-creatine.mp4";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
@@ -102,6 +103,53 @@ export default function About() {
             <motion.p variants={fadeInUp} className="text-gray-400 font-sans text-lg mb-6 leading-relaxed">
               Desert Hawk was founded by athletes who wanted a space where the only metric that mattered was effort. We took a raw space in the Tiger Building on Al Taawun St, filled it with the heaviest, most resilient equipment we could find, and opened the doors to those willing to do the work.
             </motion.p>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* WORDS FROM THE OWNER */}
+      <section className="py-24 px-6 md:px-12 bg-background relative">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+          <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={staggerContainer}
+          >
+            <motion.h2 variants={fadeInUp} className="text-primary text-sm font-sans font-bold uppercase tracking-[0.3em] mb-6">
+              Words From The Owner
+            </motion.h2>
+            <motion.h3 variants={fadeInUp} className="text-5xl md:text-7xl font-display leading-[0.9] mb-8 uppercase text-white">
+              Wassim<br/><span className="text-primary">on Creatine</span>
+            </motion.h3>
+            <motion.p variants={fadeInUp} className="text-gray-400 font-sans text-lg mb-6 leading-relaxed">
+              Straight from the owner himself — IFBB Thailand Pro and Mr. Olympia Amateur Overall champion Wassim Hassan breaks down what really matters when it comes to supplementation, training, and getting real results.
+            </motion.p>
+            <motion.p variants={fadeInUp} className="text-gray-500 font-sans text-base leading-relaxed">
+              No marketing fluff. No shortcuts. Just direct, championship-tested advice from someone who has lived it.
+            </motion.p>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: 50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="relative"
+          >
+            <div className="relative overflow-hidden border border-border bg-black">
+              <video
+                src={wassimCreatineVideo}
+                controls
+                playsInline
+                preload="metadata"
+                className="w-full h-auto object-cover max-h-[600px]"
+              />
+              <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
+                On Creatine
+              </div>
+            </div>
+            <div className="absolute inset-0 border-2 border-primary translate-x-4 -translate-y-4 -z-10" />
           </motion.div>
         </div>
       </section>

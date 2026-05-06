@@ -9,7 +9,6 @@ import trainer4 from "@/assets/images/trainer-4.png";
 import trainer5 from "@/assets/images/trainer-khodor.jpg";
 import trainer6 from "@/assets/images/trainer-mohammad.jpg";
 import mohammadBoxingVideo from "@/assets/videos/mohammad-boxing.mp4";
-import wassimCreatineVideo from "@/assets/videos/wassim-creatine.mp4";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
@@ -23,9 +22,7 @@ const trainers = [
     img: trainer1,
     bio: "The man who built Desert Hawk from the ground up. IFBB Thailand Pro Overall champion and Mr. Olympia Amateur Overall winner. Wassim coaches in person across Dubai and runs an online programming roster for athletes worldwide. No shortcuts. Just results.",
     specialties: ["Bodybuilding", "Contest Prep", "Online Coaching"],
-    certs: "IFBB Thailand Pro Overall · Mr. Olympia Amateur Overall · Personal Trainer (Dubai) · Online Coach",
-    video: wassimCreatineVideo,
-    videoLabel: "On Creatine"
+    certs: "IFBB Thailand Pro Overall · Mr. Olympia Amateur Overall · Personal Trainer (Dubai) · Online Coach"
   },
   {
     name: "Moaiad",
