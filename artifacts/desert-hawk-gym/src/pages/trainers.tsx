@@ -1,5 +1,6 @@
-import React from "react";
-import { motion } from "framer-motion";
+import React, { useState, useEffect } from "react";
+import { motion, AnimatePresence } from "framer-motion";
+import { X } from "lucide-react";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
 import trainer1 from "@/assets/images/trainer-wassim.jpg";
@@ -74,6 +75,19 @@ const trainers = [
 ];
 
 export default function Trainers() {
+  const [lightbox, setLightbox] = useState<{ src: string; alt: string } | null>(null);
+
+  useEffect(() => {
+    if (!lightbox) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setLightbox(null); };
+    window.addEventListener("keydown", onKey);
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [lightbox]);
+
   return (
     <div className="min-h-screen bg-background text-foreground overflow-hidden selection:bg-primary selection:text-white">
       <SiteNav />
@@ -117,14 +131,19 @@ export default function Trainers() {
               {/* Image (+ optional Video beside it) */}
               <div className="w-full md:w-1/2 relative group">
                 <div className={`flex gap-3 ${trainer.video ? '' : ''}`}>
-                  <div className={`relative h-[600px] overflow-hidden border border-border ${trainer.video ? 'w-1/2' : 'w-full'}`}>
+                  <button
+                    type="button"
+                    onClick={() => setLightbox({ src: trainer.img, alt: trainer.name })}
+                    className={`relative h-[600px] overflow-hidden border border-border cursor-zoom-in focus:outline-none focus:ring-2 focus:ring-primary ${trainer.video ? 'w-1/2' : 'w-full'}`}
+                    aria-label={`View larger photo of ${trainer.name}`}
+                  >
                     <img 
                       src={trainer.img} 
                       alt={trainer.name} 
                       className="w-full h-full object-cover filter grayscale contrast-125 group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60" />
-                  </div>
+                  </button>
                   {trainer.video && (
                     <div className="w-1/2 relative h-[600px] overflow-hidden border border-border bg-black">
                       <video
@@ -191,6 +210,40 @@ export default function Trainers() {
       </section>
 
       <SiteFooter />
+
+      {/* LIGHTBOX MODAL */}
+      <AnimatePresence>
+        {lightbox && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.2 }}
+            onClick={() => setLightbox(null)}
+            className="fixed inset-0 z-[100] bg-black/95 flex items-center justify-center p-4 cursor-zoom-out"
+          >
+            <button
+              type="button"
+              onClick={(e) => { e.stopPropagation(); setLightbox(null); }}
+              className="absolute top-6 right-6 p-3 bg-primary text-white hover:bg-primary/80 transition-colors z-10"
+              aria-label="Close"
+            >
+              <X size={24} />
+            </button>
+            <motion.img
+              key={lightbox.src}
+              initial={{ scale: 0.9, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              exit={{ scale: 0.9, opacity: 0 }}
+              transition={{ duration: 0.25 }}
+              src={lightbox.src}
+              alt={lightbox.alt}
+              onClick={(e) => e.stopPropagation()}
+              className="max-w-full max-h-full object-contain cursor-default"
+            />
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }
