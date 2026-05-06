@@ -12,6 +12,7 @@ import trainer3 from "@/assets/images/trainer-3.png";
 import trainer4 from "@/assets/images/trainer-4.png";
 import heroBg from "@/assets/images/hero.png";
 import wassimCreatineVideo from "@/assets/videos/wassim-creatine.mp4";
+import gymActionVideo from "@/assets/videos/gym-action.mp4";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
@@ -204,12 +205,23 @@ export default function About() {
               <img src={trainer4} alt="Trainer" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '205px' }} />
             </motion.div>
 
-            {/* Wide bottom strip */}
+            {/* Wide bottom strip — Gym action video */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}
-              className="col-span-2 md:col-span-3 overflow-hidden"
+              className="col-span-2 md:col-span-3 overflow-hidden relative bg-black"
             >
-              <img src={heroBg} alt="Desert Hawk Gym" className="w-full object-cover object-center hover:scale-105 transition-transform duration-700" style={{ maxHeight: '260px' }} />
+              <video
+                src={gymActionVideo}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full object-cover object-center"
+                style={{ maxHeight: '380px' }}
+              />
+              <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
+                Inside The Hawk
+              </div>
             </motion.div>
           </div>
         </div>

@@ -25,6 +25,7 @@ import aboutOrigin from "@/assets/images/about-origin.png";
 import facility2 from "@/assets/images/facility-2.png";
 import swimmingPool from "@/assets/images/swimming-pool.jpg";
 import boxingVideo from "@/assets/videos/mohammad-boxing.mp4";
+import gymActionVideo from "@/assets/videos/gym-action.mp4";
 
 // --- ANIMATION VARIANTS ---
 const fadeInUp = {
@@ -181,12 +182,23 @@ export default function Home() {
               <img src={swimmingPool} alt="Swimming pool" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
             </motion.div>
 
-            {/* Bottom full-width strip */}
+            {/* Bottom full-width strip — Gym action video */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}
-              className="col-span-2 md:col-span-3 overflow-hidden"
+              className="col-span-2 md:col-span-3 overflow-hidden relative bg-black"
             >
-              <img src={heroBg} alt="Gym hero" className="w-full object-cover object-center hover:scale-105 transition-transform duration-700" style={{ maxHeight: '260px' }} />
+              <video
+                src={gymActionVideo}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full object-cover object-center"
+                style={{ maxHeight: '380px' }}
+              />
+              <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
+                Inside The Hawk
+              </div>
             </motion.div>
           </div>
         </div>

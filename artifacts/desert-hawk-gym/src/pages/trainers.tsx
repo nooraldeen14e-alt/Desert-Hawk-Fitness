@@ -9,6 +9,7 @@ import trainer4 from "@/assets/images/trainer-4.png";
 import trainer5 from "@/assets/images/trainer-khodor.jpg";
 import trainer6 from "@/assets/images/trainer-mohammad.jpg";
 import mohammadBoxingVideo from "@/assets/videos/mohammad-boxing.mp4";
+import gymActionVideo from "@/assets/videos/gym-action.mp4";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
@@ -97,6 +98,32 @@ export default function Trainers() {
           >
             Meet the predators of Desert Hawk. Elite specialists forged in the fire of discipline.
           </motion.p>
+        </div>
+      </section>
+
+      {/* FEATURED GYM VIDEO */}
+      <section className="py-16 px-6 md:px-12 bg-background">
+        <div className="max-w-5xl mx-auto">
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8 }}
+            className="relative overflow-hidden border border-border bg-black"
+          >
+            <video
+              src={gymActionVideo}
+              autoPlay
+              muted
+              loop
+              playsInline
+              className="w-full h-auto object-cover max-h-[700px]"
+            />
+            <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
+              Inside Desert Hawk
+            </div>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent pointer-events-none" />
+          </motion.div>
         </div>
       </section>
 
