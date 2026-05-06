@@ -168,59 +168,13 @@ export default function About() {
             <h2 className="text-5xl md:text-7xl font-display uppercase text-white">Gym <span className="text-primary">Gallery</span></h2>
           </motion.div>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
-            {/* Tall left column */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0 }}
-              className="row-span-2 overflow-hidden"
-            >
-              <img src={facility1} alt="Gym floor" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '420px' }} />
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}
-              className="overflow-hidden"
-            >
-              <img src={aboutHero} alt="Training area" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '205px' }} />
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.15 }}
-              className="overflow-hidden"
-            >
-              <img src={facility2} alt="Power racks" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '205px' }} />
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}
-              className="overflow-hidden"
-            >
-              <img src={aboutOrigin} alt="Gym origin" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '205px' }} />
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.25 }}
-              className="overflow-hidden"
-            >
-              <img src={trainer4} alt="Trainer" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '205px' }} />
-            </motion.div>
-
-            {/* Wide bottom strip */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}
-              className="col-span-2 md:col-span-3 overflow-hidden"
-            >
-              <img src={heroBg} alt="Desert Hawk Gym" className="w-full object-cover object-center hover:scale-105 transition-transform duration-700" style={{ maxHeight: '260px' }} />
-            </motion.div>
-          </div>
-
-          {/* Featured vertical video below the grid */}
+          {/* Real gym media only — gym action video centered */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className="mt-3 max-w-md mx-auto relative overflow-hidden border border-border bg-black"
+            transition={{ duration: 0.8 }}
+            className="max-w-md mx-auto relative overflow-hidden border border-border bg-black"
           >
             <video
               src={gymActionVideo}
@@ -230,9 +184,6 @@ export default function About() {
               playsInline
               className="w-full h-auto block"
             />
-            <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
-              Inside The Hawk
-            </div>
           </motion.div>
         </div>
       </section>

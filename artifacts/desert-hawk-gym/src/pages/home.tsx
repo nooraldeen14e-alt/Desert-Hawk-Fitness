@@ -136,28 +136,20 @@ export default function Home() {
             <h2 className="text-5xl md:text-7xl font-display uppercase text-white">Gym <span className="text-primary">Gallery</span></h2>
           </motion.div>
 
-          {/* Masonry-style grid */}
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
-            {/* Large left */}
+          {/* Real gym media only */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+            {/* Swimming Pool */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0 }}
-              className="col-span-1 row-span-2 overflow-hidden"
-            >
-              <img src={facility1} alt="Gym floor" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '400px' }} />
-            </motion.div>
-
-            {/* Top middle */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}
               className="overflow-hidden"
             >
-              <img src={aboutHero} alt="Training area" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
+              <img src={swimmingPool} alt="Swimming pool" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '500px', maxHeight: '500px' }} />
             </motion.div>
 
-            {/* Right column — Vertical Boxing video (spans 2 rows) */}
+            {/* Boxing video */}
             <motion.div
-              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.15 }}
-              className="col-span-1 row-span-2 overflow-hidden relative bg-black"
+              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}
+              className="overflow-hidden relative bg-black"
             >
               <video
                 src={boxingVideo}
@@ -166,43 +158,29 @@ export default function Home() {
                 loop
                 playsInline
                 className="w-full h-full object-cover"
-                style={{ minHeight: '400px' }}
+                style={{ minHeight: '500px', maxHeight: '500px' }}
               />
               <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
                 Boxing
               </div>
-              <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent pointer-events-none" />
             </motion.div>
 
-            {/* Bottom middle */}
+            {/* Gym action video */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}
-              className="overflow-hidden"
+              className="overflow-hidden relative bg-black"
             >
-              <img src={swimmingPool} alt="Swimming pool" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
+              <video
+                src={gymActionVideo}
+                autoPlay
+                muted
+                loop
+                playsInline
+                className="w-full h-full object-cover"
+                style={{ minHeight: '500px', maxHeight: '500px' }}
+              />
             </motion.div>
           </div>
-
-          {/* Featured vertical video below the grid */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 0.2 }}
-            className="mt-3 max-w-md mx-auto relative overflow-hidden border border-border bg-black"
-          >
-            <video
-              src={gymActionVideo}
-              autoPlay
-              muted
-              loop
-              playsInline
-              className="w-full h-auto block"
-            />
-            <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
-              Inside The Hawk
-            </div>
-          </motion.div>
         </div>
       </section>
 
