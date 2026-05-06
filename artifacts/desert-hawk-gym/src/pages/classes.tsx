@@ -224,7 +224,7 @@ export default function Classes() {
 
                   <Link href="/contact" className="w-full md:w-auto">
                     <Button className="rounded-none bg-transparent border-2 border-primary text-primary hover:bg-primary hover:text-black font-display text-xl tracking-widest px-8 py-6 uppercase transition-all duration-300 shrink-0 w-full md:w-auto">
-                      Book Spot
+                      Details
                     </Button>
                   </Link>
                 </motion.div>
