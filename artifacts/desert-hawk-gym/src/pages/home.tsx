@@ -23,6 +23,7 @@ import facility1 from "@/assets/images/facility-1.png";
 import aboutHero from "@/assets/images/about-hero.png";
 import aboutOrigin from "@/assets/images/about-origin.png";
 import facility2 from "@/assets/images/facility-2.png";
+import swimmingPool from "@/assets/images/swimming-pool.jpg";
 import boxingVideo from "@/assets/videos/mohammad-boxing.mp4";
 
 // --- ANIMATION VARIANTS ---
@@ -177,7 +178,7 @@ export default function Home() {
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}
               className="overflow-hidden"
             >
-              <img src={aboutOrigin} alt="Gym origin" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
+              <img src={swimmingPool} alt="Swimming pool" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
             </motion.div>
 
             {/* Bottom full-width strip */}

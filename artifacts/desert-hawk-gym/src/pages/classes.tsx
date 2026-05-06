@@ -4,7 +4,7 @@ import { Link } from "wouter";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
 import { Button } from "@/components/ui/button";
-import facility2 from "@/assets/images/facility-2.png";
+import facility2 from "@/assets/images/swimming-pool.jpg";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
