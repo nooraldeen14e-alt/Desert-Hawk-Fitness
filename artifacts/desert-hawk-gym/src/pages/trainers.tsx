@@ -103,7 +103,7 @@ export default function Trainers() {
 
       {/* FEATURED GYM VIDEO */}
       <section className="py-16 px-6 md:px-12 bg-background">
-        <div className="max-w-5xl mx-auto">
+        <div className="max-w-md mx-auto">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -117,7 +117,7 @@ export default function Trainers() {
               muted
               loop
               playsInline
-              className="w-full h-auto object-cover max-h-[700px]"
+              className="w-full h-auto block"
             />
             <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
               Inside Desert Hawk

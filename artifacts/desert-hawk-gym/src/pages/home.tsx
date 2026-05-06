@@ -181,26 +181,28 @@ export default function Home() {
             >
               <img src={swimmingPool} alt="Swimming pool" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '195px' }} />
             </motion.div>
-
-            {/* Bottom full-width strip — Gym action video */}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}
-              className="col-span-2 md:col-span-3 overflow-hidden relative bg-black"
-            >
-              <video
-                src={gymActionVideo}
-                autoPlay
-                muted
-                loop
-                playsInline
-                className="w-full object-cover object-center"
-                style={{ maxHeight: '380px' }}
-              />
-              <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
-                Inside The Hawk
-              </div>
-            </motion.div>
           </div>
+
+          {/* Featured vertical video below the grid */}
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            className="mt-3 max-w-md mx-auto relative overflow-hidden border border-border bg-black"
+          >
+            <video
+              src={gymActionVideo}
+              autoPlay
+              muted
+              loop
+              playsInline
+              className="w-full h-auto block"
+            />
+            <div className="absolute top-4 left-4 px-3 py-1 bg-primary text-white font-sans font-bold uppercase tracking-wider text-xs pointer-events-none z-10">
+              Inside The Hawk
+            </div>
+          </motion.div>
         </div>
       </section>
 
