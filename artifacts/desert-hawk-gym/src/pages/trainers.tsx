@@ -5,10 +5,9 @@ import { SiteFooter } from "@/components/site-footer";
 import trainer1 from "@/assets/images/trainer-wassim.jpg";
 import trainer2 from "@/assets/images/trainer-elena.jpg";
 import trainer3 from "@/assets/images/trainer-marcus.jpg";
-import trainer4 from "@/assets/images/trainer-4.png";
+import trainer4 from "@/assets/images/trainer-yanal.jpg";
 import trainer5 from "@/assets/images/trainer-khodor.jpg";
 import trainer6 from "@/assets/images/trainer-mohammad.jpg";
-import trainer7 from "@/assets/images/trainer-sahar.jpg";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
@@ -66,14 +65,6 @@ const trainers = [
     bio: "14× World Champion in Syria. Power, precision, and pure intensity. Mohammad brings championship-level boxing experience to every session, coaching fighters and beginners alike. From your first jab to your hundredth round, he's already been where you're trying to go.",
     specialties: ["Boxing", "Sparring", "Pad Work"],
     certs: "14× World Champion (Syria) · Certified Boxing Coach"
-  },
-  {
-    name: "Sahar",
-    role: "Swimming Coach — Ladies & Kids",
-    img: trainer7,
-    bio: "Calm, patient, and confident in the water. Sahar leads the ladies and kids swimming sessions, building skill and confidence from the very first stroke. Whether it's a child learning to float or a woman mastering her technique, she creates a safe, focused environment where everyone progresses.",
-    specialties: ["Ladies Swimming", "Kids Swimming", "Water Confidence"],
-    certs: "Certified Swimming Instructor · Ladies & Kids Specialist"
   }
 ];
 
