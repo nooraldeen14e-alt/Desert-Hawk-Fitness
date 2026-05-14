@@ -212,6 +212,20 @@ export default function Home() {
               />
             </motion.div>
           </div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="flex justify-center mt-16"
+          >
+            <Link href="/contact">
+              <Button size="lg" className="rounded-none bg-primary hover:bg-white hover:text-black text-white font-display text-lg tracking-widest px-10 py-6 uppercase transition-all duration-300 group">
+                Visit Our Gym
+                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-2 transition-transform" />
+              </Button>
+            </Link>
+          </motion.div>
         </div>
       </section>
 
@@ -244,6 +258,20 @@ export default function Home() {
             <p className="mt-6 text-base md:text-lg text-gray-500 font-sans uppercase tracking-[0.2em]">
               Stay tuned · Further notice coming soon
             </p>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="flex justify-center mt-12"
+          >
+            <Link href="/contact">
+              <Button size="lg" className="rounded-none bg-primary hover:bg-white hover:text-black text-white font-display text-lg tracking-widest px-10 py-6 uppercase transition-all duration-300 group">
+                Be Part Of The Next One
+                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-2 transition-transform" />
+              </Button>
+            </Link>
           </motion.div>
         </div>
       </section>
@@ -291,6 +319,20 @@ export default function Home() {
               </motion.div>
             ))}
           </div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="flex justify-center mt-16"
+          >
+            <Link href="/contact">
+              <Button size="lg" className="rounded-none bg-primary hover:bg-white hover:text-black text-white font-display text-lg tracking-widest px-10 py-6 uppercase transition-all duration-300 group">
+                Train With Our Coaches
+                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-2 transition-transform" />
+              </Button>
+            </Link>
+          </motion.div>
         </div>
       </section>
 
@@ -429,6 +471,20 @@ export default function Home() {
               </Button>
             </motion.div>
           </div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="flex justify-center mt-16"
+          >
+            <Link href="/contact">
+              <Button size="lg" className="rounded-none bg-primary hover:bg-white hover:text-black text-white font-display text-lg tracking-widest px-10 py-6 uppercase transition-all duration-300 group">
+                Talk To Us About A Plan
+                <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-2 transition-transform" />
+              </Button>
+            </Link>
+          </motion.div>
         </div>
       </section>
 
@@ -447,6 +503,20 @@ export default function Home() {
           >
             Ready To <br/> <span className="text-primary">Burn?</span>
           </motion.h2>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.2 }}
+            className="flex justify-center mt-10"
+          >
+            <Link href="/contact">
+              <Button size="lg" className="rounded-none bg-primary hover:bg-white hover:text-black text-white font-display text-xl md:text-2xl tracking-widest px-10 md:px-14 py-7 md:py-8 uppercase transition-all duration-300 group">
+                Start Today
+                <ArrowRight className="ml-2 w-6 h-6 group-hover:translate-x-2 transition-transform" />
+              </Button>
+            </Link>
+          </motion.div>
         </div>
       </section>
 
