@@ -17,7 +17,7 @@ export function SiteFooter() {
             {/* Small map box */}
             <div className="rounded-lg overflow-hidden border border-border w-full max-w-sm">
               <iframe
-                src="https://maps.google.com/maps?q=Tiger+Building+Al+Taawun+St+Sharjah+UAE&output=embed&z=16"
+                src="https://maps.google.com/maps?q=Tiger+1+Building+Al+Taawun+St+Sharjah+UAE&output=embed&z=16"
                 width="100%"
                 height="180"
                 style={{ border: 0, display: "block" }}
@@ -33,7 +33,7 @@ export function SiteFooter() {
                 className="flex items-center gap-2 bg-secondary px-3 py-2 text-gray-400 hover:text-primary transition-colors font-sans text-xs"
               >
                 <MapPin className="w-3 h-3 text-primary shrink-0" />
-                Tiger Building, Al Taawun St, Sharjah
+                Tiger 1 Building, Al Taawun St, Sharjah
               </a>
             </div>
           </div>

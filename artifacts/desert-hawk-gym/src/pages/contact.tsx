@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
-import { MapPin, Phone, Mail, Clock, Loader2 } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Loader2, MessageCircle } from "lucide-react";
 
 const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 40 },
@@ -85,14 +85,14 @@ export default function Contact() {
                   <MapPin className="w-6 h-6 text-primary mt-1 shrink-0" />
                   <div>
                     <h4 className="text-white font-sans font-bold uppercase tracking-wider text-sm mb-2">Location</h4>
-                    <p className="text-gray-400 font-sans">Tiger Building<br/>Al Taawun St, Sharjah<br/>UAE</p>
+                    <p className="text-gray-400 font-sans">Tiger 1 Building<br/>Al Taawun St, Sharjah<br/>UAE</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
                   <Phone className="w-6 h-6 text-primary mt-1 shrink-0" />
                   <div>
                     <h4 className="text-white font-sans font-bold uppercase tracking-wider text-sm mb-2">Phone</h4>
-                    <p className="text-gray-400 font-sans">+971 54 221 4525</p>
+                    <a href="tel:+971542214525" className="text-gray-400 font-sans hover:text-primary transition-colors">+971 54 221 4525</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -106,7 +106,30 @@ export default function Contact() {
                   <Clock className="w-6 h-6 text-primary mt-1 shrink-0" />
                   <div>
                     <h4 className="text-white font-sans font-bold uppercase tracking-wider text-sm mb-2">Hours</h4>
-                    <p className="text-gray-400 font-sans">Daily<br/>05:00 AM – 1:30 AM</p>
+                    <p className="text-gray-400 font-sans">
+                      Saturday – Thursday<br />
+                      05:00 AM – 02:00 AM<br />
+                      Friday<br />
+                      04:00 PM – 12:00 AM
+                    </p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <MessageCircle className="w-6 h-6 text-primary mt-1 shrink-0" />
+                  <div>
+                    <h4 className="text-white font-sans font-bold uppercase tracking-wider text-sm mb-2">WhatsApp</h4>
+                    <Button
+                      asChild
+                      className="rounded-none bg-primary text-black hover:bg-white font-display tracking-widest uppercase px-4 py-2 h-auto min-h-0"
+                    >
+                      <a
+                        href="https://wa.me/971542214525"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Message Us
+                      </a>
+                    </Button>
                   </div>
                 </div>
               </div>
@@ -174,7 +197,7 @@ export default function Contact() {
           >
             <div className="absolute inset-0 pointer-events-none border-2 border-primary translate-x-4 translate-y-4 -z-10 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform duration-500" />
             <iframe 
-              src="https://www.google.com/maps?q=Tiger+Building+Al+Taawun+St+Sharjah&output=embed" 
+              src="https://www.google.com/maps?q=Tiger+1+Building+Al+Taawun+St+Sharjah&output=embed" 
               className="w-full h-full grayscale contrast-125 opacity-80 hover:opacity-100 hover:grayscale-0 transition-all duration-700"
               style={{ border: 0 }}
               allowFullScreen={false}
