@@ -6,7 +6,6 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 
 import NotFound from "@/pages/not-found";
 import Home from "@/pages/home";
-import Classes from "@/pages/classes";
 import Trainers from "@/pages/trainers";
 import About from "@/pages/about";
 import Contact from "@/pages/contact";
@@ -27,7 +26,6 @@ function Router() {
       <ScrollToTop />
       <Switch>
         <Route path="/" component={Home} />
-        <Route path="/classes" component={Classes} />
         <Route path="/trainers" component={Trainers} />
         <Route path="/about" component={About} />
         <Route path="/contact" component={Contact} />
