@@ -6,7 +6,8 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
-import { MapPin, Phone, Mail, Clock, Loader2, MessageCircle } from "lucide-react";
+import { MapPin, Phone, Mail, Clock, Loader2 } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 
 const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 40 },
@@ -115,7 +116,7 @@ export default function Contact() {
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
-                  <MessageCircle className="w-6 h-6 text-primary mt-1 shrink-0" />
+                  <FaWhatsapp className="w-6 h-6 text-primary mt-1 shrink-0" />
                   <div>
                     <h4 className="text-white font-sans font-bold uppercase tracking-wider text-sm mb-2">WhatsApp</h4>
                     <Button

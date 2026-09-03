@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "wouter";
-import { MapPin, Phone, Mail, Instagram, Youtube, MessageCircle } from "lucide-react";
+import { MapPin, Phone, Mail, Instagram, Youtube } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 
 export function SiteFooter() {
   return (
@@ -57,7 +58,7 @@ export function SiteFooter() {
                 <Youtube className="w-5 h-5" />
               </a>
               <a href="https://wa.me/971542214525" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="w-10 h-10 border border-border flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-colors">
-                <MessageCircle className="w-5 h-5" />
+                <FaWhatsapp className="w-5 h-5" />
               </a>
             </div>
           </div>
