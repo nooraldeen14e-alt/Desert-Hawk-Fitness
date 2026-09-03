@@ -3,15 +3,14 @@ import { motion, AnimatePresence, type Variants } from "framer-motion";
 import { X } from "lucide-react";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
-import { LazyVideo } from "@/components/lazy-video";
 import trainer1 from "@/assets/images/trainer-wassim.webp";
 import trainer2 from "@/assets/images/trainer-elena.webp";
 import trainer3 from "@/assets/images/trainer-marcus.webp";
 import trainer4 from "@/assets/images/trainer-4.webp";
 import trainer5 from "@/assets/images/trainer-khodor.webp";
 import trainer6 from "@/assets/images/trainer-mohammad.webp";
-import mohammadBoxingVideo from "@/assets/videos/mohammad-boxing-optimized.mp4";
-import gymActionVideo from "@/assets/videos/gym-action-optimized.mp4";
+import mohammadBoxingVideo from "@/assets/videos/mohammad-boxing.mp4";
+import gymActionVideo from "@/assets/videos/gym-action.mp4";
 
 const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 40 },
@@ -149,11 +148,13 @@ export default function Trainers() {
                   </button>
                   {trainer.video && (
                     <div className="w-1/2 relative h-[600px] overflow-hidden border border-border bg-black">
-                      <LazyVideo
+                      <video
                         src={trainer.video}
+                        autoPlay
+                        muted
+                        loop
                         playsInline
                         controls
-                        poster={trainer.img}
                         className="w-full h-full object-cover"
                       />
                       {trainer.videoLabel && (
