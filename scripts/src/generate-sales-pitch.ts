@@ -97,7 +97,7 @@ doc.text("PRESENTED TO", MARGIN, 640, { characterSpacing: 3 });
 doc.fillColor(ORANGE).fontSize(20);
 doc.text("Desert Hawk Gym", MARGIN, 660);
 doc.fillColor("#999999").font("Helvetica").fontSize(11);
-doc.text("Tiger Building, Al Taawun St, Sharjah, UAE", MARGIN, 690);
+doc.text("Tiger 1 Building, Al Taawun St, Sharjah, UAE", MARGIN, 690);
 
 doc.fillColor("#666666").fontSize(9);
 doc.text(`Prepared ${new Date().toLocaleDateString("en-GB", { year: "numeric", month: "long" })}`, MARGIN, PAGE_H - 60);

@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "wouter";
-import { MapPin, Phone, Mail, Instagram, Youtube } from "lucide-react";
+import { MapPin, Phone, Mail, Instagram, Youtube, MessageCircle } from "lucide-react";
 
 export function SiteFooter() {
   return (
@@ -41,9 +41,9 @@ export function SiteFooter() {
           <div>
             <h4 className="text-white font-display uppercase tracking-widest mb-6">Contact</h4>
             <ul className="space-y-4 font-sans text-gray-400">
-              <li className="flex items-center"><MapPin className="w-4 h-4 mr-3 text-primary shrink-0" /> Tiger Building, Al Taawun St, Sharjah</li>
+              <li className="flex items-center"><MapPin className="w-4 h-4 mr-3 text-primary shrink-0" /> Tiger 1 Building, Al Taawun St, Sharjah</li>
               <li className="flex items-center"><Phone className="w-4 h-4 mr-3 text-primary shrink-0" /> +971 54 221 4525</li>
-              <li className="flex items-center"><Mail className="w-4 h-4 mr-3 text-primary shrink-0" /> sweat@deserthawk.fit</li>
+              <li className="flex items-center"><Mail className="w-4 h-4 mr-3 text-primary shrink-0" /> deserthawkprowassim@gmail.com</li>
             </ul>
           </div>
 
@@ -55,6 +55,9 @@ export function SiteFooter() {
               </a>
               <a href="https://www.youtube.com/@Wassim_Hassan" target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="w-10 h-10 border border-border flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-colors">
                 <Youtube className="w-5 h-5" />
+              </a>
+              <a href="https://wa.me/971542214525" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="w-10 h-10 border border-border flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-colors">
+                <MessageCircle className="w-5 h-5" />
               </a>
             </div>
           </div>

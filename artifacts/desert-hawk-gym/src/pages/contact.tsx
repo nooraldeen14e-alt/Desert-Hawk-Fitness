@@ -99,7 +99,7 @@ export default function Contact() {
                   <Mail className="w-6 h-6 text-primary mt-1 shrink-0" />
                   <div>
                     <h4 className="text-white font-sans font-bold uppercase tracking-wider text-sm mb-2">Email</h4>
-                    <p className="text-gray-400 font-sans">sweat@deserthawk.fit</p>
+                    <a href="mailto:deserthawkprowassim@gmail.com" className="text-gray-400 font-sans hover:text-primary transition-colors">deserthawkprowassim@gmail.com</a>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
