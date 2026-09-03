@@ -51,7 +51,7 @@ export function SiteFooter() {
           <div>
             <h4 className="text-white font-display uppercase tracking-widest mb-6">Socials</h4>
             <div className="flex gap-4">
-              <a href="https://www.instagram.com/deserthawkgym?igsh=MXBwOWRjb29oMDAwcA==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-10 h-10 border border-border flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-colors">
+              <a href="https://www.instagram.com/deserthawkgym/?hl=en" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-10 h-10 border border-border flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-colors">
                 <Instagram className="w-5 h-5" />
               </a>
               <a href="https://www.youtube.com/@Wassim_Hassan" target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="w-10 h-10 border border-border flex items-center justify-center text-gray-400 hover:text-primary hover:border-primary transition-colors">
