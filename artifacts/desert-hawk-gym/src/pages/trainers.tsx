@@ -1,18 +1,19 @@
 import React, { useState, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, type Variants } from "framer-motion";
 import { X } from "lucide-react";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
-import trainer1 from "@/assets/images/trainer-wassim.jpg";
-import trainer2 from "@/assets/images/trainer-elena.jpg";
-import trainer3 from "@/assets/images/trainer-marcus.jpg";
-import trainer4 from "@/assets/images/trainer-4.png";
-import trainer5 from "@/assets/images/trainer-khodor.jpg";
-import trainer6 from "@/assets/images/trainer-mohammad.jpg";
-import mohammadBoxingVideo from "@/assets/videos/mohammad-boxing.mp4";
-import gymActionVideo from "@/assets/videos/gym-action.mp4";
+import { LazyVideo } from "@/components/lazy-video";
+import trainer1 from "@/assets/images/trainer-wassim.webp";
+import trainer2 from "@/assets/images/trainer-elena.webp";
+import trainer3 from "@/assets/images/trainer-marcus.webp";
+import trainer4 from "@/assets/images/trainer-4.webp";
+import trainer5 from "@/assets/images/trainer-khodor.webp";
+import trainer6 from "@/assets/images/trainer-mohammad.webp";
+import mohammadBoxingVideo from "@/assets/videos/mohammad-boxing-optimized.mp4";
+import gymActionVideo from "@/assets/videos/gym-action-optimized.mp4";
 
-const fadeInUp = {
+const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 40 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } }
 };
@@ -140,19 +141,19 @@ export default function Trainers() {
                     <img 
                       src={trainer.img} 
                       alt={trainer.name} 
+                      loading="lazy"
+                      decoding="async"
                       className="w-full h-full object-cover filter grayscale contrast-125 group-hover:grayscale-0 transition-all duration-700 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-60" />
                   </button>
                   {trainer.video && (
                     <div className="w-1/2 relative h-[600px] overflow-hidden border border-border bg-black">
-                      <video
+                      <LazyVideo
                         src={trainer.video}
-                        autoPlay
-                        muted
-                        loop
                         playsInline
                         controls
+                        poster={trainer.img}
                         className="w-full h-full object-cover"
                       />
                       {trainer.videoLabel && (

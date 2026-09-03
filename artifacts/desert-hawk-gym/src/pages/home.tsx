@@ -1,29 +1,29 @@
 import React, { useEffect, useRef } from "react";
-import { motion, useScroll, useTransform, useInView } from "framer-motion";
+import { motion, useScroll, useTransform, useInView, type Variants } from "framer-motion";
 import { ChevronRight, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
 import { Link } from "wouter";
 
-import heroBg from "@/assets/images/hero.png";
-import trainer1 from "@/assets/images/trainer-wassim.jpg";
-import trainer2 from "@/assets/images/trainer-elena.jpg";
-import trainer3 from "@/assets/images/trainer-marcus.jpg";
-import trainer4 from "@/assets/images/trainer-4.png";
-import facility1 from "@/assets/images/facility-1.png";
-import aboutHero from "@/assets/images/about-hero.png";
-import aboutOrigin from "@/assets/images/about-origin.png";
-import facility2 from "@/assets/images/facility-2.png";
-import swimmingPool from "@/assets/images/swimming-pool.jpg";
-import boxingVideo from "@/assets/videos/mohammad-boxing.mp4";
-import gymActionVideo from "@/assets/videos/gym-action.mp4";
-import gymActionVideo2 from "@/assets/videos/gym-action-2.mp4";
-import gymActionVideo3 from "@/assets/videos/gym-action-3.mp4";
-import gymActionVideo4 from "@/assets/videos/gym-action-4.mp4";
+import heroBg from "@/assets/images/hero.webp";
+import trainer1 from "@/assets/images/trainer-wassim.webp";
+import trainer2 from "@/assets/images/trainer-elena.webp";
+import trainer3 from "@/assets/images/trainer-marcus.webp";
+import trainer4 from "@/assets/images/trainer-4.webp";
+import facility1 from "@/assets/images/facility-1.webp";
+import aboutHero from "@/assets/images/about-hero.webp";
+import aboutOrigin from "@/assets/images/about-origin.webp";
+import facility2 from "@/assets/images/facility-2.webp";
+import swimmingPool from "@/assets/images/swimming-pool.webp";
+import galleryBoxing from "@/assets/images/gallery-boxing.webp";
+import galleryAction from "@/assets/images/gallery-action.webp";
+import galleryAction2 from "@/assets/images/gallery-action-2.webp";
+import galleryAction3 from "@/assets/images/gallery-action-3.webp";
+import galleryAction4 from "@/assets/images/gallery-action-4.webp";
 
 // --- ANIMATION VARIANTS ---
-const fadeInUp = {
+const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 40 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } }
 };
@@ -50,7 +50,7 @@ export default function Home() {
           className="absolute inset-0 z-0"
           style={{ y: heroY }}
         >
-          <img src={heroBg} alt="Desert Hawk Gym" className="w-full h-full object-cover object-center opacity-60" />
+          <img src={heroBg} alt="Desert Hawk Gym" className="w-full h-full object-cover object-center opacity-60" fetchPriority="high" />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
           <div className="absolute inset-0 bg-black/40" />
         </motion.div>
@@ -129,87 +129,47 @@ export default function Home() {
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0 }}
               className="overflow-hidden"
             >
-              <img src={swimmingPool} alt="Swimming pool" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '500px', maxHeight: '500px' }} />
+              <img src={swimmingPool} alt="Swimming pool" loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '500px', maxHeight: '500px' }} />
             </motion.div>
 
-            {/* Boxing video */}
+            {/* Boxing preview */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.1 }}
               className="overflow-hidden relative bg-black"
             >
-              <video
-                src={boxingVideo}
-                autoPlay
-                muted
-                loop
-                playsInline
-                className="w-full h-full object-cover"
-                style={{ minHeight: '500px', maxHeight: '500px' }}
-              />
+              <img src={galleryBoxing} alt="Boxing training" loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '500px', maxHeight: '500px' }} />
             </motion.div>
 
-            {/* Gym action video */}
+            {/* Gym action preview */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.2 }}
               className="overflow-hidden relative bg-black"
             >
-              <video
-                src={gymActionVideo}
-                autoPlay
-                muted
-                loop
-                playsInline
-                className="w-full h-full object-cover"
-                style={{ minHeight: '500px', maxHeight: '500px' }}
-              />
+              <img src={galleryAction} alt="Gym training" loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '500px', maxHeight: '500px' }} />
             </motion.div>
 
-            {/* Gym action video 2 */}
+            {/* Gym action preview 2 */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.3 }}
               className="overflow-hidden relative bg-black"
             >
-              <video
-                src={gymActionVideo2}
-                autoPlay
-                muted
-                loop
-                playsInline
-                className="w-full h-full object-cover"
-                style={{ minHeight: '500px', maxHeight: '500px' }}
-              />
+              <img src={galleryAction2} alt="Strength training" loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '500px', maxHeight: '500px' }} />
             </motion.div>
 
-            {/* Gym action video 3 */}
+            {/* Gym action preview 3 */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.4 }}
               className="overflow-hidden relative bg-black"
             >
-              <video
-                src={gymActionVideo3}
-                autoPlay
-                muted
-                loop
-                playsInline
-                className="w-full h-full object-cover"
-                style={{ minHeight: '500px', maxHeight: '500px' }}
-              />
+              <img src={galleryAction3} alt="Gym action" loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '500px', maxHeight: '500px' }} />
             </motion.div>
 
-            {/* Gym action video 4 */}
+            {/* Gym action preview 4 */}
             <motion.div
               initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: 0.5 }}
               className="overflow-hidden relative bg-black"
             >
-              <video
-                src={gymActionVideo4}
-                autoPlay
-                muted
-                loop
-                playsInline
-                className="w-full h-full object-cover"
-                style={{ minHeight: '500px', maxHeight: '500px' }}
-              />
+              <img src={galleryAction4} alt="Gym action" loading="lazy" decoding="async" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" style={{ minHeight: '500px', maxHeight: '500px' }} />
             </motion.div>
           </div>
 
@@ -310,7 +270,7 @@ export default function Home() {
                 transition={{ delay: i * 0.2, duration: 0.6 }}
                 className="group relative h-[500px] overflow-hidden"
               >
-                <img src={trainer.img} alt={trainer.name} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter grayscale group-hover:grayscale-0" />
+                <img src={trainer.img} alt={trainer.name} loading="lazy" decoding="async" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 filter grayscale group-hover:grayscale-0" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent opacity-80" />
                 <div className="absolute bottom-0 left-0 p-8 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
                   <h4 className="text-primary text-sm uppercase tracking-[0.2em] font-bold mb-2">{trainer.role}</h4>
@@ -491,7 +451,7 @@ export default function Home() {
       {/* CTA / CONTACT */}
       <section className="py-0 relative h-[600px] flex items-center justify-center">
         <div className="absolute inset-0 z-0">
-          <img src={facility2} alt="Power racks" className="w-full h-full object-cover" />
+          <img src={facility2} alt="Power racks" loading="lazy" decoding="async" className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-black/80" />
         </div>
         <div className="relative z-10 text-center px-4 max-w-4xl">
