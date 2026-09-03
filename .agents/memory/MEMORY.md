@@ -1,0 +1,1 @@
+- [Vite build environment](vite-build-env.md) — manual builds need the workflow’s routing variables, including port and base path.

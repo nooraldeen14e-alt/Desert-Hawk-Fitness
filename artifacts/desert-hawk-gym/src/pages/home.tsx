@@ -365,7 +365,7 @@ export default function Home() {
             className="text-center mb-20"
           >
             <h2 className="text-5xl md:text-7xl font-display uppercase text-white">Pricing</h2>
-            <p className="text-gray-400 mt-4 max-w-xl mx-auto font-sans text-lg">Straightforward pricing. No hidden fees. Just results.</p>
+            <p className="text-gray-400 mt-4 max-w-xl mx-auto font-sans text-lg">Straightforward pricing. No hidden fees. Just results. All prices include VAT.</p>
           </motion.div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-7xl mx-auto">
@@ -380,7 +380,7 @@ export default function Home() {
               <h3 className="text-xl font-display uppercase text-white group-hover:text-black mb-2 transition-colors duration-300">1 Month</h3>
               <p className="text-gray-400 group-hover:text-black/70 mb-4 font-sans text-xs transition-colors duration-300">Kick things off. No commitment required.</p>
               <div className="text-4xl font-display text-primary group-hover:text-black mb-1 transition-colors duration-300">210<span className="text-sm text-gray-500 group-hover:text-black/60"> AED</span></div>
-              <p className="text-gray-500 group-hover:text-black/60 font-sans text-xs mb-6 transition-colors duration-300">one-time</p>
+              <p className="text-gray-500 group-hover:text-black/60 font-sans text-xs mb-6 transition-colors duration-300">one-time · VAT included</p>
               <ul className="space-y-3 mb-8 flex-1">
                 {['24/7 Access to Facilities', 'Standard Gym Equipment', 'Locker Room Access', 'Month-to-Month'].map((feat, i) => (
                   <li key={i} className="flex items-center text-gray-300 group-hover:text-black font-sans text-sm transition-colors duration-300">
@@ -407,7 +407,7 @@ export default function Home() {
               <h3 className="text-xl font-display uppercase text-white group-hover:text-black mb-2 transition-colors duration-300">3 Months</h3>
               <p className="text-gray-400 group-hover:text-black/70 mb-4 font-sans text-xs transition-colors duration-300">Build the habit. Full access included.</p>
               <div className="text-4xl font-display text-primary group-hover:text-black mb-1 transition-colors duration-300">525<span className="text-sm text-gray-500 group-hover:text-black/60"> AED</span></div>
-              <p className="text-gray-500 group-hover:text-black/60 font-sans text-xs mb-6 transition-colors duration-300">175 AED/mo</p>
+              <p className="text-gray-500 group-hover:text-black/60 font-sans text-xs mb-6 transition-colors duration-300">175 AED/mo · VAT included</p>
               <ul className="space-y-3 mb-8 flex-1">
                 {['24/7 Access to Facilities', 'All Premium Equipment', 'Unlimited Group Classes', '1 PT Session per Month', 'Recovery Sauna Access'].map((feat, i) => (
                   <li key={i} className="flex items-center text-gray-300 group-hover:text-black font-sans text-sm transition-colors duration-300">
@@ -431,7 +431,7 @@ export default function Home() {
               <h3 className="text-xl font-display uppercase text-white group-hover:text-black mb-2 transition-colors duration-300">6 Months</h3>
               <p className="text-gray-400 group-hover:text-black/70 mb-4 font-sans text-xs transition-colors duration-300">Serious commitment, serious results.</p>
               <div className="text-4xl font-display text-primary group-hover:text-black mb-1 transition-colors duration-300">945<span className="text-sm text-gray-500 group-hover:text-black/60"> AED</span></div>
-              <p className="text-gray-500 group-hover:text-black/60 font-sans text-xs mb-6 transition-colors duration-300">157.50 AED/mo</p>
+              <p className="text-gray-500 group-hover:text-black/60 font-sans text-xs mb-6 transition-colors duration-300">157.50 AED/mo · VAT included</p>
               <ul className="space-y-3 mb-8 flex-1">
                 {['24/7 Access to Facilities', 'All Premium Equipment', 'Unlimited Group Classes', '1 PT Session per Month', 'Recovery Sauna Access', 'Priority Booking'].map((feat, i) => (
                   <li key={i} className="flex items-center text-gray-300 group-hover:text-black font-sans text-sm transition-colors duration-300">
@@ -458,7 +458,7 @@ export default function Home() {
               <h3 className="text-xl font-display uppercase text-white group-hover:text-black mb-2 transition-colors duration-300">1 Year</h3>
               <p className="text-gray-400 group-hover:text-black/70 mb-4 font-sans text-xs transition-colors duration-300">Go all in. Maximum savings, maximum gains.</p>
               <div className="text-4xl font-display text-primary group-hover:text-black mb-1 transition-colors duration-300">1575<span className="text-sm text-gray-500 group-hover:text-black/60"> AED</span></div>
-              <p className="text-gray-500 group-hover:text-black/60 font-sans text-xs mb-6 transition-colors duration-300">131.25 AED/mo</p>
+              <p className="text-gray-500 group-hover:text-black/60 font-sans text-xs mb-6 transition-colors duration-300">131.25 AED/mo · VAT included</p>
               <ul className="space-y-3 mb-8 flex-1">
                 {['24/7 Access to Facilities', 'All Premium Equipment', 'Unlimited Group Classes', '2 PT Sessions per Month', 'Recovery Sauna Access', 'Priority Booking'].map((feat, i) => (
                   <li key={i} className="flex items-center text-gray-300 group-hover:text-black font-sans text-sm transition-colors duration-300">
