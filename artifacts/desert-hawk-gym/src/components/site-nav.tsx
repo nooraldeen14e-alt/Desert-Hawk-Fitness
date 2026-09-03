@@ -3,6 +3,7 @@ import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import desertHawkLogo from "@/assets/images/desert-hawk-logo-white.png";
 
 const navLinks = [
   { label: "Home", href: "/" },
@@ -18,9 +19,8 @@ export function SiteNav() {
   return (
     <>
       <nav className="fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-6 py-4 md:px-12 mix-blend-difference text-white">
-        <Link href="/" onClick={() => setOpen(false)} className="text-3xl font-display uppercase tracking-widest flex items-center gap-2 hover:opacity-80 transition-opacity">
-          <span className="text-primary">Desert</span>
-          <span>Hawk</span>
+        <Link href="/" onClick={() => setOpen(false)} className="flex items-center hover:opacity-80 transition-opacity">
+          <img src={desertHawkLogo} alt="Desert Hawk Gym" className="h-9 md:h-10 w-auto object-contain" />
         </Link>
 
         {/* Desktop links */}
