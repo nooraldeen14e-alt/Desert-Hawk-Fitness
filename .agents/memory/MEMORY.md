@@ -1,1 +1,2 @@
 - [Vite build environment](vite-build-env.md) — manual builds need the workflow’s routing variables, including port and base path.
+- [Gym media performance](gym-media-performance.md) — preserve full autoplay videos; optimize surrounding dead code and duplicate assets first.

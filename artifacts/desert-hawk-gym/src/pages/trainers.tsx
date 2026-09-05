@@ -155,6 +155,7 @@ export default function Trainers() {
                         loop
                         playsInline
                         controls
+                        preload="metadata"
                         className="w-full h-full object-cover"
                       />
                       {trainer.videoLabel && (

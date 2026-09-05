@@ -2,15 +2,7 @@ import React from "react";
 import { motion, type Variants } from "framer-motion";
 import { SiteNav } from "@/components/site-nav";
 import { SiteFooter } from "@/components/site-footer";
-import facility1 from "@/assets/images/facility-1.webp";
-import facility2 from "@/assets/images/facility-2.webp";
 import aboutHero from "@/assets/images/about-hero.webp";
-import aboutOrigin from "@/assets/images/about-origin.webp";
-import trainer1 from "@/assets/images/trainer-wassim.webp";
-import trainer2 from "@/assets/images/trainer-2.webp";
-import trainer3 from "@/assets/images/trainer-3.webp";
-import trainer4 from "@/assets/images/trainer-4.webp";
-import heroBg from "@/assets/images/hero.webp";
 import swimmingPool from "@/assets/images/swimming-pool.webp";
 import wassimCreatineVideo from "@/assets/videos/wassim-creatine.mp4";
 import boxingVideo from "@/assets/videos/mohammad-boxing.mp4";
@@ -207,6 +199,7 @@ export default function About() {
                 muted
                 loop
                 playsInline
+                preload="metadata"
                 className="w-full h-full object-cover"
                 style={{ minHeight: '500px', maxHeight: '500px' }}
               />
@@ -223,6 +216,7 @@ export default function About() {
                 muted
                 loop
                 playsInline
+                preload="metadata"
                 className="w-full h-full object-cover"
                 style={{ minHeight: '500px', maxHeight: '500px' }}
               />
@@ -239,6 +233,7 @@ export default function About() {
                 muted
                 loop
                 playsInline
+                preload="metadata"
                 className="w-full h-full object-cover"
                 style={{ minHeight: '500px', maxHeight: '500px' }}
               />
@@ -255,6 +250,7 @@ export default function About() {
                 muted
                 loop
                 playsInline
+                preload="metadata"
                 className="w-full h-full object-cover"
                 style={{ minHeight: '500px', maxHeight: '500px' }}
               />
@@ -271,6 +267,7 @@ export default function About() {
                 muted
                 loop
                 playsInline
+                preload="metadata"
                 className="w-full h-full object-cover"
                 style={{ minHeight: '500px', maxHeight: '500px' }}
               />

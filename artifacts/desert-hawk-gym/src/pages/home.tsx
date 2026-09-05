@@ -1,5 +1,5 @@
-import React, { useEffect, useRef } from "react";
-import { motion, useScroll, useTransform, useInView, type Variants } from "framer-motion";
+import React from "react";
+import { motion, useScroll, useTransform, type Variants } from "framer-motion";
 import { ChevronRight, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SiteNav } from "@/components/site-nav";
@@ -10,10 +10,6 @@ import heroBg from "@/assets/images/hero.webp";
 import trainer1 from "@/assets/images/trainer-wassim.webp";
 import trainer2 from "@/assets/images/trainer-elena.webp";
 import trainer3 from "@/assets/images/trainer-marcus.webp";
-import trainer4 from "@/assets/images/trainer-4.webp";
-import facility1 from "@/assets/images/facility-1.webp";
-import aboutHero from "@/assets/images/about-hero.webp";
-import aboutOrigin from "@/assets/images/about-origin.webp";
 import facility2 from "@/assets/images/facility-2.webp";
 import swimmingPool from "@/assets/images/swimming-pool.webp";
 import boxingVideo from "@/assets/videos/mohammad-boxing.mp4";
@@ -26,14 +22,6 @@ import gymActionVideo4 from "@/assets/videos/gym-action-4.mp4";
 const fadeInUp: Variants = {
   hidden: { opacity: 0, y: 40 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } }
-};
-
-const staggerContainer = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: { staggerChildren: 0.2 }
-  }
 };
 
 export default function Home() {
@@ -143,6 +131,7 @@ export default function Home() {
                 muted
                 loop
                 playsInline
+                preload="metadata"
                 className="w-full h-full object-cover"
                 style={{ minHeight: '500px', maxHeight: '500px' }}
               />
@@ -159,6 +148,7 @@ export default function Home() {
                 muted
                 loop
                 playsInline
+                preload="metadata"
                 className="w-full h-full object-cover"
                 style={{ minHeight: '500px', maxHeight: '500px' }}
               />
@@ -175,6 +165,7 @@ export default function Home() {
                 muted
                 loop
                 playsInline
+                preload="metadata"
                 className="w-full h-full object-cover"
                 style={{ minHeight: '500px', maxHeight: '500px' }}
               />
@@ -191,6 +182,7 @@ export default function Home() {
                 muted
                 loop
                 playsInline
+                preload="metadata"
                 className="w-full h-full object-cover"
                 style={{ minHeight: '500px', maxHeight: '500px' }}
               />
@@ -207,6 +199,7 @@ export default function Home() {
                 muted
                 loop
                 playsInline
+                preload="metadata"
                 className="w-full h-full object-cover"
                 style={{ minHeight: '500px', maxHeight: '500px' }}
               />
