@@ -24,11 +24,22 @@ export default function Contact() {
     if (submitting) return;
     setSubmitting(true);
     try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(form),
-      });
+      const isNetlifyForms = import.meta.env.VITE_NETLIFY_FORMS === "true";
+      const res = isNetlifyForms
+        ? await fetch("/", {
+            method: "POST",
+            headers: { "Content-Type": "application/x-www-form-urlencoded" },
+            body: new URLSearchParams({
+              "form-name": "contact",
+              ...form,
+              "bot-field": "",
+            }).toString(),
+          })
+        : await fetch("/api/contact", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(form),
+          });
       if (!res.ok) {
         const data = await res.json().catch(() => ({}));
         throw new Error(data.error || "Failed to send message");
@@ -138,7 +149,16 @@ export default function Contact() {
 
             <div className="bg-secondary p-8 border border-border">
               <h3 className="text-2xl font-display uppercase text-white mb-6">Drop a Line</h3>
-              <form onSubmit={handleSubmit} className="space-y-6">
+              <form
+                name="contact"
+                method="POST"
+                data-netlify="true"
+                data-netlify-honeypot="bot-field"
+                onSubmit={handleSubmit}
+                className="space-y-6"
+              >
+                <input type="hidden" name="form-name" value="contact" />
+                <input type="hidden" name="bot-field" value="" />
                 <div className="space-y-2">
                   <label className="text-xs font-sans font-bold uppercase tracking-widest text-gray-400">Name</label>
                   <Input

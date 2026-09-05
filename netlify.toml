@@ -1,0 +1,14 @@
+[build]
+  command = "pnpm --filter @workspace/desert-hawk-gym run build"
+  publish = "artifacts/desert-hawk-gym/dist/public"
+
+[build.environment]
+  BASE_PATH = "/"
+  NODE_VERSION = "22"
+  PNPM_VERSION = "10.26.1"
+  VITE_NETLIFY_FORMS = "true"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
